@@ -4,7 +4,7 @@
 
 Browse openings for recent graduates and people starting their careers.
 
-**2,208 openings in the latest refresh** · Updates every six hours
+**2,208 openings in the latest refresh** · Updates every hour
 
 [Browse the job board](https://verticeshq.github.io/india-entry-level-jobs/) · [Explore on Vertices](https://www.verticeshq.com/entry-level-jobs?utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme#connect)
 
@@ -2129,4 +2129,4 @@ Browse openings for recent graduates and people starting their careers.
 
 _Showing the newest 2,107 of 2,208 listings; GitHub limits the README size._
 
-<!-- Pages build: 2b711c08e0ecfe7acd639edb502bdc9bde9faaa7d5dba7a68c76f23314937d79 -->
+<!-- Pages build: ac933ca2024782a38deef7c08a1fc2351265a4c55fd37e4086ae915267eda113 -->
