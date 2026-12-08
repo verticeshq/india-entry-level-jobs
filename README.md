@@ -47,4 +47,4 @@ This shortlist is refreshed automatically every six hours.
 | Intuitive Surgical India | [Field Service Engineer](https://www.verticeshq.com/jobs/search?jobId=4802606702&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) | Coimbatore | 2026-12-07 |
 | Wells Fargo | [Associate Fraud &amp; Claims Operations Representative](https://www.verticeshq.com/jobs/search?jobId=4867096163&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) | Bengaluru | 2026-12-07 |
 
-<!-- Pages build: 7fd06fb4f386bf26600e8d4cd67e02ba33f088beab503b3511954fc56345ca23 -->
+<!-- Pages build: 9e5ce04a1fedeadfb63ba40b18c6d7ceaf7f77d3659c77141e69c06353ae88e8 -->
