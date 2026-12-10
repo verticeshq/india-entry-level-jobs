@@ -4,92 +4,113 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-2%2C315-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-322-16a34a) ![Companies](https://img.shields.io/badge/Companies-823-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-2%2C355-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-326-16a34a) ![Companies](https://img.shields.io/badge/Companies-817-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/india-entry-level-jobs/) · [Explore on Vertices](https://www.verticeshq.com/entry-level-jobs?utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme#connect)
 
 **More boards** · [India internships](https://github.com/verticeshq/india-internships) · [US internships](https://github.com/verticeshq/us-internships) · [US new-grad](https://github.com/verticeshq/us-new-grad-jobs)
 
-_Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Browse all openings on Vertices](https://www.verticeshq.com/entry-level-jobs?utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme)._
+_Showing the newest 1,974 of 2,355 listings. GitHub limits the README size. [Browse all openings on Vertices](https://www.verticeshq.com/entry-level-jobs?utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme)._
 
 ## Browse by category
 
 | Jump to a category | | |
 | --- | --- | --- |
-| [Engineering - Software](#readme-category-engineering-software) · 220 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 180 | [Finance and Investment](#readme-category-finance-and-investment) · 164 |
-| [Customer Support and Success](#readme-category-customer-support-and-success) · 159 | [Marketing and Communications](#readme-category-marketing-and-communications) · 89 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 86 |
-| [Engineering - Mechanical](#readme-category-engineering-mechanical) · 64 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 63 | [Operations](#readme-category-operations) · 62 |
-| [Information Technology](#readme-category-information-technology) · 60 | [Data and Analytics](#readme-category-data-and-analytics) · 59 | [Administrative and Office Support](#readme-category-administrative-and-office-support) · 54 |
-| [Technical Support](#readme-category-technical-support) · 50 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 49 | [Quality Assurance and Testing](#readme-category-quality-assurance-and-testing) · 44 |
-| [Production and Manufacturing](#readme-category-production-and-manufacturing) · 42 | [Security (IT/Physical)](#readme-category-security-it-physical) · 42 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 41 |
-| [Healthcare - Clinical](#readme-category-healthcare-clinical) · 39 | [Education and Training](#readme-category-education-and-training) · 38 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 32 |
-| [Other / General](#readme-category-other-general) · 31 | [Project and Program Management](#readme-category-project-and-program-management) · 31 | [Content and Copywriting](#readme-category-content-and-copywriting) · 26 |
-| [Consulting](#readme-category-consulting) · 24 | [Business Development](#readme-category-business-development) · 20 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 20 |
-| [Product Management](#readme-category-product-management) · 20 | [Real Estate](#readme-category-real-estate) · 20 | [Art and Creative](#readme-category-art-and-creative) · 18 |
-| [Engineering (General)](#readme-category-engineering-general) · 17 | [Engineering - Hardware](#readme-category-engineering-hardware) · 15 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 7 |
-| [Sales](#readme-category-sales) · 6 | [Customer Service](#readme-category-customer-service) · 5 | [Quality Assurance](#readme-category-quality-assurance) · 5 |
-| [accounting](#readme-category-accounting) · 3 | [Architecture and Interior Design](#readme-category-architecture-and-interior-design) · 3 | [Finance](#readme-category-finance) · 3 |
-| [Human Resources](#readme-category-human-resources) · 3 | [Data Analyst](#readme-category-data-analyst) · 2 | [engineering](#readme-category-engineering) · 2 |
-| [Food Service](#readme-category-food-service) · 2 | [IT Support](#readme-category-it-support) · 2 | [Risk Management](#readme-category-risk-management) · 2 |
-| [Software Development](#readme-category-software-development) · 2 | [accountingfinance](#readme-category-accountingfinance) · 1 | [Actuarial](#readme-category-actuarial) · 1 |
+| [Engineering - Software](#readme-category-engineering-software) · 230 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 179 | [Finance and Investment](#readme-category-finance-and-investment) · 155 |
+| [Customer Support and Success](#readme-category-customer-support-and-success) · 153 | [Marketing and Communications](#readme-category-marketing-and-communications) · 90 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 87 |
+| [Information Technology](#readme-category-information-technology) · 67 | [Engineering - Mechanical](#readme-category-engineering-mechanical) · 65 | [Data and Analytics](#readme-category-data-and-analytics) · 64 |
+| [Operations](#readme-category-operations) · 61 | [Administrative and Office Support](#readme-category-administrative-and-office-support) · 59 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 52 |
+| [Accounting and Auditing](#readme-category-accounting-and-auditing) · 51 | [Technical Support](#readme-category-technical-support) · 50 | [Quality Assurance and Testing](#readme-category-quality-assurance-and-testing) · 45 |
+| [Production and Manufacturing](#readme-category-production-and-manufacturing) · 44 | [Security (IT/Physical)](#readme-category-security-it-physical) · 44 | [Education and Training](#readme-category-education-and-training) · 43 |
+| [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 43 | [Healthcare - Clinical](#readme-category-healthcare-clinical) · 33 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 32 |
+| [Project and Program Management](#readme-category-project-and-program-management) · 32 | [Other / General](#readme-category-other-general) · 28 | [Content and Copywriting](#readme-category-content-and-copywriting) · 26 |
+| [Consulting](#readme-category-consulting) · 23 | [Business Development](#readme-category-business-development) · 20 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 20 |
+| [Product Management](#readme-category-product-management) · 19 | [Art and Creative](#readme-category-art-and-creative) · 17 | [Engineering (General)](#readme-category-engineering-general) · 17 |
+| [Real Estate](#readme-category-real-estate) · 15 | [Engineering - Hardware](#readme-category-engineering-hardware) · 14 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 8 |
+| [Customer Service](#readme-category-customer-service) · 6 | [Sales](#readme-category-sales) · 6 | [Quality Assurance](#readme-category-quality-assurance) · 4 |
+| [Finance](#readme-category-finance) · 3 | [Human Resources](#readme-category-human-resources) · 3 | [Software Development](#readme-category-software-development) · 3 |
+| [accounting](#readme-category-accounting) · 2 | [Architecture and Interior Design](#readme-category-architecture-and-interior-design) · 2 | [engineering](#readme-category-engineering) · 2 |
+| [IT Support](#readme-category-it-support) · 2 | [Risk Management](#readme-category-risk-management) · 2 | [Software Engineering](#readme-category-software-engineering) · 2 |
+| [Travel](#readme-category-travel) · 2 | [accountingfinance](#readme-category-accountingfinance) · 1 | [Actuarial](#readme-category-actuarial) · 1 |
 | [administration](#readme-category-administration) · 1 | [Analyst](#readme-category-analyst) · 1 | [Automotive](#readme-category-automotive) · 1 |
 | [Banking and Finance](#readme-category-banking-and-finance) · 1 | [business analyst](#readme-category-business-analyst) · 1 | [business operations](#readme-category-business-operations) · 1 |
 | [Client Services](#readme-category-client-services) · 1 | [clinical research](#readme-category-clinical-research) · 1 | [community management](#readme-category-community-management) · 1 |
-| [customer support](#readme-category-customer-support) · 1 | [data management](#readme-category-data-management) · 1 | [Data Science](#readme-category-data-science) · 1 |
+| [customer support](#readme-category-customer-support) · 1 | [Data Analyst](#readme-category-data-analyst) · 1 | [Data Science](#readme-category-data-science) · 1 |
 | [education](#readme-category-education) · 1 | [Engineering - Electrical](#readme-category-engineering-electrical) · 1 | [Engineering &amp; Science](#readme-category-engineering-science) · 1 |
 | [expediting](#readme-category-expediting) · 1 | [Financial Analysis](#readme-category-financial-analysis) · 1 | [Financial Analyst](#readme-category-financial-analyst) · 1 |
-| [Financial Services](#readme-category-financial-services) · 1 | [fraud analysis](#readme-category-fraud-analysis) · 1 | [Fraud Analyst](#readme-category-fraud-analyst) · 1 |
-| [fraud management](#readme-category-fraud-management) · 1 | [fraud prevention](#readme-category-fraud-prevention) · 1 | [hris analyst](#readme-category-hris-analyst) · 1 |
-| [Information Security](#readme-category-information-security) · 1 | [Logistics](#readme-category-logistics) · 1 | [Maintenance](#readme-category-maintenance) · 1 |
-| [Operational Support](#readme-category-operational-support) · 1 | [Process Associate](#readme-category-process-associate) · 1 | [Procurement](#readme-category-procurement) · 1 |
-| [research](#readme-category-research) · 1 | [Research and Science](#readme-category-research-and-science) · 1 | [Sales Operations](#readme-category-sales-operations) · 1 |
-| [Software Engineering](#readme-category-software-engineering) · 1 | [Strategy](#readme-category-strategy) · 1 | [supply chain](#readme-category-supply-chain) · 1 |
-| [Supply Chain Logistics Procurement](#readme-category-supply-chain-logistics-procurement) · 1 | [tax](#readme-category-tax) · 1 | [Team Leader](#readme-category-team-leader) · 1 |
-| [Translation](#readme-category-translation) · 1 | [Travel](#readme-category-travel) · 1 | [Trust and Safety](#readme-category-trust-and-safety) · 1 |
-| [Other](#readme-category-other) · 4 |  |  |
+| [Financial Services](#readme-category-financial-services) · 1 | [Food Service](#readme-category-food-service) · 1 | [fraud analysis](#readme-category-fraud-analysis) · 1 |
+| [Fraud Analyst](#readme-category-fraud-analyst) · 1 | [fraud management](#readme-category-fraud-management) · 1 | [fraud prevention](#readme-category-fraud-prevention) · 1 |
+| [hris analyst](#readme-category-hris-analyst) · 1 | [Information Security](#readme-category-information-security) · 1 | [KYC](#readme-category-kyc) · 1 |
+| [Logistics](#readme-category-logistics) · 1 | [Maintenance](#readme-category-maintenance) · 1 | [Operational Support](#readme-category-operational-support) · 1 |
+| [Process Associate](#readme-category-process-associate) · 1 | [Procurement](#readme-category-procurement) · 1 | [research](#readme-category-research) · 1 |
+| [Research and Science](#readme-category-research-and-science) · 1 | [Sales Operations](#readme-category-sales-operations) · 1 | [supply chain](#readme-category-supply-chain) · 1 |
+| [Supply Chain Logistics Procurement](#readme-category-supply-chain-logistics-procurement) · 1 | [tax](#readme-category-tax) · 1 | [Translation](#readme-category-translation) · 1 |
+| [Travel Coordinator](#readme-category-travel-coordinator) · 1 | [Trust and Safety](#readme-category-trust-and-safety) · 1 | [Other](#readme-category-other) · 6 |
 
 <a name="readme-category-engineering-software"></a>
 
 ### Engineering - Software
 
-220 listings · [Back to categories ↑](#browse-by-category)
+230 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| NICE | **Software Engineer, CX** | Pune | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1041148916&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Altraize | **SharePoint Developer** | Karnataka / Tamil Nadu +3 more | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1041563606&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Grab | **Software Engineer, iOS** | Bengaluru | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1082600431&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Altraize | **SPFx Developer with ReactJs** | Karnataka / Tamil Nadu +3 more | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1133742823&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| KLA | **Software Quality Engineer** | Chennai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1368902336&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| skit | **Builder – AI Agents** | Bengaluru | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1409535143&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Verisk Analytics | **Software Engineer I** | Hyderabad | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1857640671&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Twilio | **Software Engineer (L2), Applied Search** | India | 🏠 Remote | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2465820149&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Perforce | **DevOps Engineer - Perfecto (macOS &amp; Puppet)** | Pune | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3252524230&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citi | **Junior Java Backend Developer** | Pune | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3484770256&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citi | **Application Development Programmer Analyst (Python Applications)** | Pune | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3787579027&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ramboll | **Engineer - Trainee, Structures** | Gurugram | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4577861671&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gartner, Inc. | **Software Engineer (2-4 yrs in SugarCRM, PHP &amp; MySQL)** | Gurugram | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5061493782&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| BlackRock | **Associate, AI Data Scientist- Private Markets** | Bengaluru | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5356104380&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| KLA | **Precision Instrumentation Software Engineer** | Chennai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5377445130&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Diebold Nixdorf, Incorporated | **Software Engineer (C#, .NET Core, React JS, Azure, Retail Domain)** | Hyderabad | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5930065946&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| DXC Technology | **Analyst II Software Engineering** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6766718790&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ivanti | **Software Engineer - Frontend** | India | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7724775952&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ACI Worldwide | **Technical Consultant** | Mumbai | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8667563580&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ramboll | **Engineer HV Primary Engineering - Chennai** | Chennai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9539316821&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| illumina | **DevOps Engineer 2** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1006537111&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cutshort Lightning | **Junior DevOps Engineer** | Hyderabad | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1033721176&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Gartner, Inc. | **Software Engineer (Workday- XML, XSLT, Custom Reports, EIB, Studio, PECI OR Picof reqd)** | Gurugram | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1072350171&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| JDA Software | **Software Engineer- ReactJS, Redux &amp; Flux** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1142096677&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **Jr. Python Developer** | Pune | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2149931012&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | NCR VOYIX Corporation | **Software Engineer II** | Chennai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2793788659&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Masters India Private Limited | **Junior DevOps Engineer /DevOps Engineer (Immediate Joiner preferred )** | Noida | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3078496295&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Jones Lang LaSalle (JLL) | **Data Engineer 1** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3618541230&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| unisys | **Associate Engineer Software Applications Engineer** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5514314974&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| HyrHub | **Backend engineer (Python/Golang)** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4934081234&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TechOrCoffee | **Full Stack Web Developer** | Bengaluru | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5351998649&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Johnson Controls | **Engineer Customer Success** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5744053388&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Citi | **Fullstack Software Engineer** | Pune | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5897897811&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Zeta | **Site Reliability Engineer- II** | Mumbai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6434076516&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Walter P Moore | **Design Engineer I - Construction Engineering** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6924853820&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| tsc | **DevOps Engineer** | Ahmedabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6931877332&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | synechron | **Jr. Java Full Stack Developer** | Pune | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7702264016&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| MSD | **Associate. Specialist, Manufacturing Automation** | Hyderabad | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9248985838&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| SDS softwares | **Python Developer** | India | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1020506693&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| NICE | **Professional Services Engineer, Actimize(PL/SQL Developer, BFSI)** | Pune | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1125635099&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ihl | **Cloud &amp; Integration Engineer** | Chennai | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1133698738&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Smiths Group | **Software Engineer** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2500649487&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Sigmoid (India) | **DataOps Engineer II** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3713001269&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Software Development Engineer Frontend** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4347099778&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| McDermott Middle East, Inc. | **Associate Subsea Engineer** | Chennai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5359603135&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Staffnixcom | **Data Engineer (Python, LLM)** | Pune | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5380139597&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Arcadis | **Traffic Engineer (fresher upto 3 yrs exp)** | Hyderabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5486951453&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Software Engineer Applied AI** | Hyderabad | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5664040384&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| CUBE | **Content Capture Automation Junior Analyst** | Puducherry | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5847751019&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Capgemini | **FBS AI Engineer, Assoc** | Pune / Hyderabad | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6185812240&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| unisys | **AB Suite developer** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6435464870&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| BreachLock | **Site Reliability Engineer - Product Support** | Pune | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6610842970&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| JDA Software | **IN-Technical Consultant - Consulting** | Coimbatore | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6671247773&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| hsquare | **Mobile App Developer SDE- I** | Delhi | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7385772503&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Commvault | **AI Engineer** | Bengaluru / India | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7714250239&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Thomson Reuters | **Associate Solutions Architect (M&amp;A)** | Bengaluru | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8052442194&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Sigmoid (India) | **DataOps Engineer I** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8082931310&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Alcon | **Associate II, Software Engineering** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8985178070&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mellow Vault | **Java Developer Fresher** | Noida | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9168033708&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| NICE | **Software Engineer - AI &amp; Angular or React** | Pune | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9735025057&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Java Developer** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9909491416&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Avaloq | **Software Developer- PLSQL** | Pune | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9922828075&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| SDS softwares | **Python Developer** | India | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1020506693&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Rana AI | **Backend / Full-Stack Engineer (Voice AI Platform)** | India | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1038383297&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| NICE | **Professional Services Engineer, Actimize(PL/SQL Developer, BFSI)** | Pune | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1125635099&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ihl | **Cloud &amp; Integration Engineer** | Chennai | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1133698738&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Smiths Group | **Software Engineer** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2500649487&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Sigmoid (India) | **DataOps Engineer II** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3713001269&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Staffnixcom | **Data Engineer (Python, LLM)** | Pune | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5380139597&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Arcadis | **Traffic Engineer (fresher upto 3 yrs exp)** | Hyderabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5486951453&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| CUBE | **Content Capture Automation Junior Analyst** | Puducherry | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5847751019&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Capgemini | **FBS AI Engineer, Assoc** | Pune / Hyderabad | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6185812240&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| unisys | **AB Suite developer** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6435464870&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| BreachLock | **Site Reliability Engineer - Product Support** | Pune | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6610842970&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| JDA Software | **IN-Technical Consultant - Consulting** | Coimbatore | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6671247773&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| hsquare | **Mobile App Developer SDE- I** | Delhi | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7385772503&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Commvault | **AI Engineer** | Bengaluru / India | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7714250239&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Thomson Reuters | **Associate Solutions Architect (M&amp;A)** | Bengaluru | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8052442194&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Sigmoid (India) | **DataOps Engineer I** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8082931310&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Rana AI | **Voice AI Engineer (LLM, Speech &amp; Conversation Design)** | India | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8869515540&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mellow Vault | **Java Developer Fresher** | Noida | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9168033708&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| NICE | **Software Engineer - AI &amp; Angular or React** | Pune | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9735025057&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Avaloq | **Software Developer- PLSQL** | Pune | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9922828075&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Kinaxis Inc. | **Operation Research Scientist, Supply Chain** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1055707193&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ibaset | **Associate Database Developer** | Ahmedabad | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1091081045&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | HyrHub | **Backend Developer II (Python / Go)** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1122121828&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -110,7 +131,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Airbus India Private Limited | **PM Business Analytics Solution Developer** | Bengaluru | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7818439587&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Vertiv Group Corporation | **Associate Engineer Software Engineering VIII** | Pune | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7832382224&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Sutherland | **Java Developer** | Mumbai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9314748022&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **AI Engineer** | Gurugram | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9635361886&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Stripe | **Software Engineer, New Grad** | Bengaluru | — | 6 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5820644367&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | p99soft | **AI Integration Engineer** | Hyderabad | 🔀 Hybrid | 6 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7071299882&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Brudite Private Limited | **Associate Software Engineer** | Jaipur | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3295119592&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -147,8 +167,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Ramboll | **Trainee - BIM, Civil Structures, REC** | Gurugram | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5363912047&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Radian Generation | **Solar Asset Management Associate I (Portfolio Associate I)** | Chennai | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6733891639&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Rockwell Automation | **AI/ML Engineer** | Pune | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8331731879&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| FactSet | **Software Engineer II - Python Full Stack Developer** | Hyderabad | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8671351010&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Sabre | **Software Engineer II** | Bengaluru | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9621358424&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | NCR VOYIX Corporation | **Application Development Engineer (I)-PLSQL, Oracle EBS** | Chennai | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1029861905&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Saneforce | **Android Developer** | Chennai | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1132494094&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | AQR | **Engineering - Quant Research Development - PI Analytics- Analyst** | Bengaluru | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1138947951&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -198,7 +216,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | AFRY | **Road Design Engineer** | Noida | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4861347674&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Walter P Moore | **Design Engineer I/ II - Diagnostics** | Pune | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5980730525&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Ramboll | **Graduate Detailing Engineer -Structural- Hyderabad** | Madhapur | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6751030119&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| NatWest Group | **WoW - Software Engineer** | Chennai | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7392494291&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | KLA | **Software Engineer (Full Stack)** | Chennai | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8748047261&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | KLA | **Software Engineer, Precision Instrumentation** | Chennai | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1034828822&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Heartfulness | **Jr Quantity Surveyor** | Hyderabad | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3164168214&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -213,6 +230,7 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | AI Accountant | **Software Development Engineer II** | Bengaluru | 🔀 Hybrid | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8361775161&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Conscious Engines | **Junior Research Engineer - Computer Vision &amp; OCR** | Bengaluru | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8390568597&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Energy Products and Services | **Software Engineer** | Kochi | 🔀 Hybrid | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9275356703&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| NCR VOYIX Corporation | **Software Engineer II-Golang &amp; Kubernetes** | Chennai | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9418013991&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | CRUX | **Full Stack Developer** | Chennai | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9925238693&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Rockwell Automation | **Software Engineer** | Pune | 🔀 Hybrid | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1090147528&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Talent500 INC | **Frontend Developer - React.js &amp; HTML** | Hyderabad | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1126064497&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -267,51 +285,53 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Airbus India Private Limited | **Cabin Retrofit Solutions Engineer** | Bengaluru | 🔀 Hybrid | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3836052970&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Zeta | **Site Reliability Engineer- II** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4510511039&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Terabase Energy | **SCADA Engineer** | India | 🏠 Remote | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5157157205&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Hevodata | **Associate SDE** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6752387466&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Capgemini | **FBS Application Developer II - Guidewire** | Pune / Hyderabad | 🔀 Hybrid | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6952704397&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| KLA | **Software Engineer** | Chennai | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8253647083&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Narvee Technologies India Pvt Ltd | **promt engineer** | Hyderabad | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8304729605&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| intangles | **Developer- Mobile Application** | Pune | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8731892256&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| SolarEdge | **Embedded &amp; Automation Engineer** | Bengaluru | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1138278303&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Capgemini | **FBS DevOps Engineer** | Pune / Hyderabad | 🔀 Hybrid | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2098220125&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Metayb Private Limited | **SAP - ABAP Fresher** | Chennai | 🔀 Hybrid | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5048760796&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| httpswwwicloudemscomvlog | **Fresher AIML- Software Engineer** | India | 🏠 Remote | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5526906377&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-sales-and-business-growth"></a>
 
 ### Sales and Business Growth
 
-180 listings · [Back to categories ↑](#browse-by-category)
+179 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Agilent Technologies, Inc. | **Pre-Sales Application Engineer - Biopharma** | Bengaluru | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1010166917&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Louis Dreyfus Company | **Sales Operations Analyst** | Gurugram | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1077279767&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TD SYNNEX | **Presales Consultant- Networking** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1093577479&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ABB | **Sales &amp; Service Engineer** | Ahmedabad | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1283442318&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Empower | **Writer Mktg RFP** | Bangalore Urban | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1556060952&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Medtronic | **Sales Executive - Surgical Innovation** | Jaipur | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2013162727&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Sika AG | **Assistant Manager - Technical Services (Construction)** | Patna | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2264181663&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| iValue Group | **Associate Specialist - Technical** | Delhi | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2882212214&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gartner, Inc. | **Business Development Executive** | Gurugram | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2933963756&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| CIEL HR | **Hiring Beauty Advisors - Cosmetics Brand** | Bangalore Rural | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3112463549&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| UPS | **Account Executive** | India | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9274082355&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Rentokil Initial | **Sales Executive** | Mumbai / Navi Mumbai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1112909501&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Blue Machines AI | **Deployment Strategist, Applied AI** | Delhi | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1157130117&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | hpe | **Digital presales Greenlake Solutions Architect (Japanese)** | Bengaluru | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2106648345&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Saneforce | **Business Development Executive** | Chennai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3136332080&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Paytm | **KAM: Associate: Oil &amp; Gas: Mumbai** | Mumbai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3188683655&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| RWS | **Associate Sales Operations Analyst** | Mumbai | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3465284402&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Cummins Inc. | **Sales Operations Coordinator - Level I** | Gurugram | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3623444703&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | The Knot Worldwide | **Sales Associate, Venue New Business** | Jaipur | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4660296342&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Coursera | **Sales Operations Analyst** | India | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5245805072&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Experian | **Assistant Manager Sales** | Chennai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5874972104&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Vashi Integrated Solutions Limited | **Executive** | Navi Mumbai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5877423961&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ABB | **Sales Support Specialist** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7021003127&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Maersk | **Customer Success Specialist** | Chennai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7440909480&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Humppl | **Sales and marketing** | India | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1006008678&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Zenius IT Services Pvt Ltd | **Marketing &amp; Sales Associate** | Hyderabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1124764814&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ezspace | **Sales Advisor** | Delhi | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1155619293&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Gartner, Inc. | **Business Development Executive, MSE, GTS** | Gurugram | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1633906182&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| TD SYNNEX | **Inside Sales Representative- Broadcom** | Mumbai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1779475288&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **GTM Engineer** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2719360023&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Executive** | Navi Mumbai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3597504937&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Banking Debt Collection Jobs All Over West Bengal.** | Murshidabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4815670413&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| TD SYNNEX | **Inside Sales Representative- Dell CSG** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5409357627&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ezspace | **Process Executive – Lead Generation** | Delhi | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6467708464&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Enigmasoft Technologies Pvt. Ltd. | **Junior Procurement Officer** | Panjim | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6483868182&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| TVL MEDIA | **Business Development Executive** | Noida | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7201590624&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Softobiz | **SB 1541 - Sales Development Representative** | Hyderabad | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7320828836&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| hr | **Sales Development Representative** | Hyderabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8136566404&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ultimate Business System Pvt LTD | **Lead Generation Specialist** | Surat | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8531753717&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cummins Inc. | **Administrative Associate - Level II - Sales** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9266649483&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| BXI World LLP | **Freelance Membership Sales Associate** | India | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9635345170&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Humppl | **Sales and marketing** | India | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1006008678&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Zenius IT Services Pvt Ltd | **Marketing &amp; Sales Associate** | Hyderabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1124764814&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ezspace | **Sales Advisor** | Delhi | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1155619293&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gartner, Inc. | **Business Development Executive, MSE, GTS** | Gurugram | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1633906182&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TD SYNNEX | **Inside Sales Representative- Broadcom** | Mumbai | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1779475288&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Rana AI | **Inside Sales Executive (Calling)** | India | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2551831151&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Executive** | Navi Mumbai | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3597504937&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Banking Debt Collection Jobs All Over West Bengal.** | Murshidabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4815670413&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TD SYNNEX | **Inside Sales Representative- Dell CSG** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5409357627&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ezspace | **Process Executive – Lead Generation** | Delhi | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6467708464&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Enigmasoft Technologies Pvt. Ltd. | **Junior Procurement Officer** | Panjim | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6483868182&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TVL MEDIA | **Business Development Executive** | Noida | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7201590624&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Softobiz | **SB 1541 - Sales Development Representative** | Hyderabad | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7320828836&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| hr | **Sales Development Representative** | Hyderabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8136566404&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ultimate Business System Pvt LTD | **Lead Generation Specialist** | Surat | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8531753717&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cummins Inc. | **Administrative Associate - Level II - Sales** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9266649483&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Reelo | **Sales Development Representative (SDR)** | Ahmedabad | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1066950969&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Fresh Prints | **Sales Operations &amp; Executive Assistant** | Hyderabad | 🏠 Remote | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1079294993&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | MBS Global | **Account Executive** | Gandhinagar | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2355994773&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -322,7 +342,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Hello Mentor Private Limited | **Edtech Inside Sales** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6698020529&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Attero | **Executive** | Roorkee | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7235771377&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Weekday AI | **Business Development Executive** | Chennai / Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8112318358&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Sales Executive** | Bengaluru / Kochi +2 more | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8373348487&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | PGAGI | **Business Development Associate** | India | 🏠 Remote | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8519090356&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Infasta | **Business Development Executive (B2B Saas Sales)** | Hyderabad | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9411119755&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Hello Mentor Private Limited | **Inside Sales - Edtech Bangalore** | Bengaluru | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2844934680&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -342,7 +361,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | PGAGI | **Sales Closer (Commission-Based)** | Bengaluru | 🏠 Remote | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6843110238&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Primetrace Technologies | **Field Sales &amp; Merchant Onboarding Executive** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6998327970&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Nasugroupcom | **Career Counsellor** | Bengaluru | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1113916056&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Empower | **Writer Mktg RFP** | Bengaluru | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1556060952&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Saadaa | **Fashion Consultant** | Jaipur | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4392949304&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | UPS | **ACCOUNT EXECUTIVE** | India | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5417282871&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Weekday AI | **Travel Advisor** | Mumbai | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6983758995&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -355,9 +373,7 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Tops Infosolutions | **Business Development Executive (IT Sales)** | Ahmedabad | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5384416963&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ADCI - Tamil Nadu - A83 | **Brand Specialist - German** | Tamil Nadu | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6321310921&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Snowflake | **Sales Development Representative** | Delhi | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6433322232&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ADCI - Maharashtra | **Brand Specialist - German** | Mumbai | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7680840048&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | NICE | **Sales Development Representative, CX** | Mumbai | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7727403606&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Eclick Softwares and Solutions Pvt Ltd | **Website Consultant (Voice and Sales Process)** | Kolkata | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7878133929&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | LinkedIn | **Sales Development Representative** | Bengaluru | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8382805493&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Rimigo | **Inside Sales Associate - Travel** | Bengaluru | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1124552793&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Bureau | **Sales Support Executive** | Mumbai | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1430803392&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -367,7 +383,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | JumpCloud | **Partner Account Executive, SMB, North America Region - India** | Bengaluru | 🏠 Remote | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7124675938&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | LambdaTest | **Business Development Representative - US** | Noida | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7170789615&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Paytm | **KAM - Associate - QR - (Bhilai)** | Bhilai | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7639658335&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Arrow Electronics, Inc. | **Executive Business Development** | Pune | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8893831248&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Reconectai | **Sales Development Representative (SDR)** | Bengaluru | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9414038723&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | The OmniJobs | **Business Development Associate** | Gurugram | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9441338189&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | WEQ Technologies | **Tech - Inbound Sales Executive** | Mumbai | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9485240755&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -406,7 +421,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Weekday AI | **Assistant Manager Sales** | Bengaluru | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3368453525&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Xoxoday | **Sales Development Representative - Middle East Region** | Bengaluru | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4501018103&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | EASYECOM | **Ecommerce Consultant** | Bengaluru | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5563639266&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| NetApp | **Sales Analyst** | Bengaluru | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6947962753&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | NetCom Learning | **Campaign Development Representative(CDR)** | Bengaluru | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7798318985&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Zentrix Technologies | **Sales Development Representative** | Noida | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1083961776&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ScribbleLinks | **Corporate Sales Closer** | Mumbai | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1141793969&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -459,71 +473,70 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Hello Mentor Private Limited | **B2B Marketing Executive** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3167375954&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Daasho | **Business Development Executive** | Chennai | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5121733912&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Staffise | **Business Development Executive** | Gurugram | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5275897858&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Playto Labs | **Business Development Associate (Fresher)** | Bengaluru | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8260257365&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Xoxoday | **Sales Development Representative (SDR)** | Bengaluru | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8282964721&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Playto Labs | **Business Development Representative (Fresher)** | Bengaluru | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9565010533&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Playto Labs | **Business Development Representative (Fresher)** | Bengaluru | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9593739833&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cognizant | **Associate - Sales Intelligence** | Pune | 🏠 Remote | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4113115570&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Clinogenesis Research Institute | **Inside Sales Executive** | Bengaluru | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4768135281&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-finance-and-investment"></a>
 
 ### Finance and Investment
 
-164 listings · [Back to categories ↑](#browse-by-category)
+155 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Wells Fargo | **Commercial Loan Closing Associate - Loan IQ (LIQ) / Loan Syndication, Loan Operations** | Bengaluru | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1510629541&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Premier Research | **Invoice Specialist - FS** | India | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1724499002&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ISS Group Holdings Limited | **India - Accounts Payable Executive** | Chennai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2234679738&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WM Logistics India Private Ltd | **FSS \|\| India Junior Analyst, Process \|\| 10-Dec-2026** | Indore | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2455139167&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wood | **Payroll Administrator** | Gurugram | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2604699592&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Empower | **Specialist EPW Quality Assurance** | Bangalore Urban | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3163529619&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ford Motor | **Intercompany Europe Receivables Analyst** | Chennai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3879547356&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| S&amp;P Global | **Application Associate , Proprietary Data and Office Tools** | Hyderabad | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4186310525&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| BNY Mellon | **Associate, Accountant** | Pune | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5411074652&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| fedex | **Financial Accountant** | India / Hyderabad | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5700139777&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| S&amp;P Global | **Analyst, Product Development** | Gurugram | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6973171564&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| MSCI | **Market Risk Specialist** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7533463138&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Premier Research | **Invoice Specialist - FS Level 1** | India | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9511495569&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Conduent | **Accounting Services Associate I** | Kochi | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9595730124&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| SS&amp;C Technologies | **Associate** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9687217110&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Clarivate | **Cash Applications Associate** | Noida | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9965186030&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | SGS | **Junior Invoicing &amp; Billing Specialist** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1000536586&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Flex | **Analyst – General Ledger** | Chennai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1052002208&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Flex | **Junior Financial Analyst - Cost Accounting Solutions** | Chennai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1102886988&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Flex | **Analyst – General Ledger** | Coimbatore | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1120297849&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Flex | **Analyst - General Ledger** | Chennai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1386584366&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | csf | **U.S Payroll Analyst** | Delhi | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1904808612&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Swiggy | **Captain 1** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2382079908&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | WTW | **Actuarial Associate, Strategic Risk Consulting** | Mumbai / Thane | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2541596859&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Conduent | **Accounting Services Associate II** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3577059086&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Empower | **Analyst Payroll &amp; Benefits** | Bangalore Urban | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3777897051&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| lseg | **Associate Content Analyst** | Bengaluru | 🔀 Flexible | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5161070700&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | RSM | **Supervisor 1, Financial Due Diligence** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5866487387&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| alegeus | **B-Banking Operations Associate II** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6047445137&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Harris | **Account Receivable Associate** | India | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6087890970&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Amex GBT | **HFM Consolidation Accountant** | Gurugram | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6244407330&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Conduent | **Accounting Services Associate II** | Kochi | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6296618915&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Kimberly-Clark | **Invoice Processing Trainee** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6594923941&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Empower | **DB Benefits Administrator** | Gurugram | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6784869275&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | FC Global Services India LLP (First Citizens India) | **Analyst - Credit Analysis** | Bengaluru | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6937518348&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | FC Global Services India LLP (First Citizens India) | **Analyst - Credit Analysis** | Bengaluru | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7111200886&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| S&amp;P Global | **Operations Analyst, ETF &amp; Index Benchmarking Solutions** | Noida | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9117735548&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WM Logistics India Private Ltd | **Oct&#39;26: India Analyst, Process** | Gurugram | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7534714672&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | BNY Mellon | **Specialist, OPS Data Management &amp; Quantitative Analysis** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9368054062&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Citi | **Wealth - Model Risk Management Analyst II** | Gurugram | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9712375274&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| WM Logistics India Private Ltd | **India Analyst, Process** | Indore | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1042215312&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Maersk | **LCL Operations &amp; FinOps Specialist** | Airoli | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1058174362&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Commercial Loan Closing Associate** | Hyderabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1070020792&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Bank of America | **Assistant Manager** | Mumbai | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1120458336&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Fidelity International | **FTC Process Associate (6 Months)** | Gurugram | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1233046888&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Fractal | **CA Industrial Trainee** | Mumbai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1354434843&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| S&amp;P Global | **Fixed Income Pricing Analyst** | Noida | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2877041359&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| S&amp;P Global | **Analyst, Product Development** | Gurugram | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3049594765&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Commercial Lending Servicing Representative** | Hyderabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3598432383&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Citco | **Fund Services. Analyst Loan Operations** | Telangana / Hyderabad | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3929632872&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| DESRI | **Copy of Industrial Trainee - Tax** | Hyderabad | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4496405346&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Finance Analyst - Property Admin** | Hyderabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4723531771&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| eBay | **Indirect Tax Analyst** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5165611010&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| supertribe | **Chartered Accountant ( VCFO Domain )** | Mumbai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5249063746&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Thomson Reuters | **Billing Specialist (C2C)** | Bengaluru | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5249237441&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Wealth Underwriting Assistant-CRE, Spreading, pre underwriting** | Hyderabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5535719541&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Analyst - Sustainable Operations** | Gurugram | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5559810113&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Loop | **Pricing Analyst** | Mumbai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6584536672&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **CIB Lending Operations Administration Representative** | Hyderabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7290787767&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Adobe | **Accountant 3** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7565085894&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Caterpillar Inc. | **Analyst - RTR** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8220138802&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **CIB Lending Operations Administration Associate-P1** | Bengaluru | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8628119835&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| supertribe | **Executive - Accounts** | Mumbai | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9227505494&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WM Logistics India Private Ltd | **India Analyst, Process** | Indore | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1042215312&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Maersk | **LCL Operations &amp; FinOps Specialist** | Airoli | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1058174362&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **Commercial Loan Closing Associate** | Hyderabad | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1070020792&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Bank of America | **Assistant Manager** | Mumbai | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1120458336&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Fidelity International | **FTC Process Associate (6 Months)** | Gurugram | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1233046888&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Fractal | **CA Industrial Trainee** | Mumbai | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1354434843&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citco | **Fund Services. Analyst Loan Operations** | Telangana / Hyderabad | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3929632872&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| DESRI | **Copy of Industrial Trainee - Tax** | Hyderabad | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4496405346&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Finance Analyst - Property Admin** | Hyderabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4723531771&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| eBay | **Indirect Tax Analyst** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5165611010&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| supertribe | **Chartered Accountant ( VCFO Domain )** | Mumbai | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5249063746&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **Wealth Underwriting Assistant-CRE, Spreading, pre underwriting** | Hyderabad | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5535719541&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Analyst - Sustainable Operations** | Gurugram | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5559810113&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Loop | **Pricing Analyst** | Mumbai | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6584536672&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **CIB Lending Operations Administration Representative** | Hyderabad | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7290787767&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Caterpillar Inc. | **Analyst - RTR** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8220138802&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **CIB Lending Operations Administration Associate-P1** | Bengaluru | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8628119835&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| supertribe | **Executive - Accounts** | Mumbai | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9227505494&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | SS&amp;C Technologies | **Associate** | Mumbai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1029484992&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Investment Banker** | Surat | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1038661959&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Chartered Accountant Internal Auditor** | Surat | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1085792698&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Citco | **Associate Data Analyst** | Hyderabad / Telangana | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1122863458&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| alegeus | **Banking Operations Associate I** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1289862167&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Chartered Accountant GST** | Surat | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1954306748&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Flex | **Analyst - General Ledger** | Chennai | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2900080751&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Citi | **Rec Proofing Rep** | Pune | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5180196378&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | BlackRock | **Associate, Reconciliations** | Mumbai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5292497205&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -546,11 +559,8 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Bank of America | **Team Member** | Gurugram | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7183840869&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Citco | **Finance.Analyst Accounts Payable** | Maharashtra / Pune | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8471754182&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | lseg | **Content Analyst** | Bengaluru | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8842065420&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Commercial Banking Portfolio Associate** | Bengaluru | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9944727072&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Aon Corporation | **Analyst I Investment Consulting** | Bengaluru | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1139867241&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Bank of America | **Team Leader** | Mumbai | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2195230491&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | techdome | **Chartered Accountant / CA Articleship** | Hyderabad / Indore | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2586889228&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Bank of America | **Team Leader** | Chennai | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3382016967&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **FOS Executive Job in Bank.** | Bankura | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4486553348&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Maersk | **Area LnS Analyst** | Pune | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5093753991&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Citi | **Reference Data Services Representative** | Gurugram | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5599073174&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -571,8 +581,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Tap Invest | **Finance Executive** | Bengaluru | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6636878279&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Amgen | **Associate Contracts &amp; Pricing** | Hyderabad | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8453752280&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Zeeco | **Management Trainee - Chartered Accountant (Manufacturing / Oil and Gas)** | Mumbai | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8542995142&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Entry level finance Specialist** | Bengaluru | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8879811770&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Accounts payable entry professional** | Bengaluru | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9993992071&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Cognizant | **Associate - FP&amp;A** | Gurugram | 🏠 Remote | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1075830108&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Metayb Private Limited | **CMA walkin drive - 3rd Dec 2026** | Chennai | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1127457218&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Conduent | **Accounting Services Associate I** | Bengaluru | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1350448107&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -588,7 +596,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Caterpillar Inc. | **Accounting Associate** | Bengaluru | 🏢 On-site | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3644546330&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Citi | **Asset Servicing Intermediate Analyst** | Pune | — | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9159525740&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Citi | **Officer, Trade Processing - Securities and Derivatives Analyst** | Gurugram | 🔀 Hybrid | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2131128434&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| LUXASIA | **Finance Executive** | Delhi | 🔀 Hybrid | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2928644983&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Capco | **Credit Analyst** | India | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3556610350&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | WPP | **Analyst - Treasury (Temp)** | Mumbai | 🔀 Hybrid | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6704156887&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | MSCI | **Multi Assets Index Quant Research Analyst** | Mumbai | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7404102753&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -616,7 +623,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | sisinty | **Assistant Manager Finance** | Bengaluru | 🏢 On-site | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2240388518&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Conduent | **Accounting Services Associate I** | Kochi | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1023427759&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Citi | **Reference Data Management Representative** | Pune | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1993220647&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| GP Strategies Corporation | **Sales Compensation Analyst** | Chennai | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7957148309&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Wiley | **Systems Accounts Executive** | Noida | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8143884589&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Conduent | **Accounting Services Associate I** | Kochi | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8963538949&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | G-P | **Payroll &amp; Billing Specialist (APAC Payroll Focus)** | India | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9154852265&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -631,57 +637,58 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Cognizant | **PE-Accounts Payable** | Chennai | 🏠 Remote | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8018366880&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Narvee Technologies India Pvt Ltd | **collection executive** | Hyderabad | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1110458319&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Clean Max Enviro Energy Solutions Private ... | **Reimbursement Executive - HR** | Mumbai | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2093257500&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| PepsiCo | **Associate Manager- Finance** | Hyderabad | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6236423137&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| mlp | **PnL Attribution Analytics** | Mumbai | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7194861506&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| enveu | **Finance Executive** | Noida | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9931405217&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Project Finance Analyst - CP&amp;O** | Bengaluru | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1086181562&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cambridge Wealth (Baker Street Fintech) | **Accounts Executive &amp; EA to Founder** | Pune | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1088445247&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Darkroom | **Compensation &amp; Partner Payouts Specialist** | India | 🏠 Remote | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3208536602&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Citi | **Tax Analyst** | Mumbai | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5787879949&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-customer-support-and-success"></a>
 
 ### Customer Support and Success
 
-159 listings · [Back to categories ↑](#browse-by-category)
+153 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Bank of America | **Team Member** | Gurugram | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1087478122&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weave | **Implementation Specialist, Single** | India | 🏠 Remote | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1151774040&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Hexaware | **Telecom Team Member-BPS** | Chennai | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1230999453&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| UPS | **Customer Service Rep – Account Maintenance-18** | India | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2064034519&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Starbucks | **Barista** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3468773891&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WNS Global Services | **Pune Magarpatta Walk-in CRF** | Pune | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3595126573&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Addepar | **Alternatives Data Onboarding Specialist** | Pune | 🏠 Remote | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6769697713&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Johnson Controls | **Customer Service Executive** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7083298602&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| GLG | **Associate, Client Solutions** | Gurugram | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9182652614&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | TransPerfect | **Player Support Agent (English) - Remote** | Bengaluru | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1005379772&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Entain | **Payments Associate** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1010143018&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Twilio | **Onboarding Operations Specialist 1** | India | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1092204250&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Maersk | **Ocean Customer experience specialist** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1097816680&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Blitz | **Telecaller** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1117588912&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **Customer Service Representative - Social Care** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2117318647&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Wells Fargo | **Customer resolution Representative** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2922331253&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| lseg | **Order Management Specialist** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2989569198&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Herbalife | **Officer, Walk-in, AS - India** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3269571087&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Concentrix | **Assistant Manager, Operations** | Kolkata | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3330558611&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Maersk | **Ocean Customer Experience Specialist** | Airoli | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4122018166&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **Customer Service Representative - Social Care** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5243994041&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Jones Lang LaSalle (JLL) | **Helpdesk Executive** | Mumbai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6039097047&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | NatWest Group | **Customer Service &amp; Operations Analyst** | Chennai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6258318141&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Fresh Prints | **Client Success Executive (Jewelry Industry)** | Hyderabad | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6891633358&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Brainwonders | **Telecaller (School Admissions)** | Bengaluru | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7112257350&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Greytip Software Private Limited | **Associate-Product Support(Fresher)** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1027482559&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| TransPerfect | **Player Support Agent (EN) - Remote** | Bengaluru | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1087549823&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Devdort | **Chat Support Executive** | Ahmedabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1325422083&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Herbalife | **Officer, MBPC - India** | Kolkata | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1597586215&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Banking Debt Collection Jobs All Over West Bengal.** | Jhargram | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1988364543&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Marriott International | **Food &amp; Beverage Associate** | Tehri | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2371516055&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Reelo | **Customer Support Specialist** | Ahmedabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3362578438&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Banking Debt Collection Jobs All Over West Bengal.** | Birbhum | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3645256840&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ammega | **Customer Service Executive** | Chennai | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5336215916&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Devdort | **Digital Customer Engagement Specialist – International Non-Voice** | Bhubaneswar | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7191138610&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Devdort | **Chat Support Associate (Non Voice Process)** | Bhubaneswar | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7874529319&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Concentrix | **Team Leader, Operations** | Hyderabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8810661421&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Rippling | **Customer Support Specialist - Device Management** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8168492219&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Innovaccer Analytics | **4878-Data Ops Engineer-II** | Noida | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8312261885&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Greytip Software Private Limited | **Associate-Product Support(Fresher)** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1027482559&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TransPerfect | **Player Support Agent (EN) - Remote** | Bengaluru | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1087549823&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Devdort | **Chat Support Executive** | Ahmedabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1325422083&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Herbalife | **Officer, MBPC - India** | Kolkata | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1597586215&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Banking Debt Collection Jobs All Over West Bengal.** | Jhargram | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1988364543&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Reelo | **Customer Support Specialist** | Ahmedabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3362578438&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Banking Debt Collection Jobs All Over West Bengal.** | Birbhum | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3645256840&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ammega | **Customer Service Executive** | Chennai | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5336215916&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Devdort | **Digital Customer Engagement Specialist – International Non-Voice** | Bhubaneswar | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7191138610&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Devdort | **Chat Support Associate (Non Voice Process)** | Bhubaneswar | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7874529319&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Concentrix | **Team Leader, Operations** | Hyderabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8810661421&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Concentrix | **Team Leader** | Hyderabad | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1015839320&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| fedex | **Customer Care Representative Associate** | India / Mumbai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1602435217&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | S&amp;P Global | **Associate, Insurance Client Services** | Ahmedabad | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1667578930&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Weekday AI | **Customer Success Associate** | Mumbai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4554266164&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Aon Corporation | **IND Contact Centre Representative I** | Gurugram | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5032713365&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Telecalling Executive job** | Kulti | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5750545335&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Farnell | **Customer Support Representative** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7220542582&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | TaskUs | **Teammate-Voice/Chat-IND - Navi Mumbai - MUM** | Navi Mumbai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7405632188&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Thorlabs | **Customer Service Representative (m/w/x)** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8656984908&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| LexisNexis Risk | **ORF Associate** | Chennai | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8804019006&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Sutherland | **Product Support Executive** | Hyderabad | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9704972532&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Telecalling Jobs in Durgapur .** | Birbhum | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1998160996&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | CrewBloom | **Client Operations and Outreach Coordinator** | India | 🏠 Remote | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1003200750&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -695,13 +702,11 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | fedex | **Customer Care Representative-Associate** | India / Gurugram | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7615730628&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Addepar | **Client Support Analyst** | Pune | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7807886212&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | CleanHarbors | **Associate Customer Care Voice** | Pune | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8152503122&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Johnson Controls | **Service Coordinator** | Pune | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9133801673&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Maersk | **Ocean Customer Experience Specialist** | Pune | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1045221973&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Banking KYC Verifications Jobs In Bankura.** | Bankura | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1596875146&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Datamark, Inc. | **Telugu Language Interpreter** | Chennai | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3542322762&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Bondscanner | **Business Operations Associate** | Bengaluru | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3680828432&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Sourcing and Tendering Specialist** | Bengaluru | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4432221177&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| NCR Atleos | **Service Operations Associate II** | Mumbai | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5829656210&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | hpe | **Customer Account Specialist** | Bengaluru | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7058141011&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ixigo | **Executive- Customer Experience** | Gurugram | 🏠 Remote | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8544323026&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Saadaa | **Executive - Customer Support (Non-Voice)** | Jaipur | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9261520339&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -721,8 +726,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Ultimate Business System Pvt LTD | **Implementation Executive** | Surat | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1645524527&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Sago | **Panel Helpdesk Trainee (Voice)** | Gurugram | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2058193543&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Sago | **Panel Helpdesk Trainee - (Voice)** | Gurugram | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2212227742&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Maersk | **Ocean Customer Service Specialist** | Pune | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2480658910&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| WNS Global Services | **Pune Magarpatta Walk-in CRF** | Pune | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3595126573&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | udchalo | **Process Executive** | Pune | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5020760993&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Primetrace Technologies | **Support Executive** | Ka | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5121944871&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Ultimate Business System Pvt LTD | **Implementation Executive** | Surat | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5139188631&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -732,7 +735,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | UPS | **US Customer Service Representative** | India | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1151775377&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Ultimate Business System Pvt LTD | **Customer Support Executive** | Surat | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5563999455&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Saneforce | **Customer Success Executive** | Chennai | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6608699684&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| JDA Software | **Support Engineer 2 - WMS/Warehouse management System** | Coimbatore | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7822117464&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Torero Softwares Limited | **Customer Support Executive** | Mumbai | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7831320434&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | NielsenIQ | **Jr. Customer Support Analyst** | Pune | 🔀 Hybrid | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1114784718&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Rentokil Initial | **Customer Experience Executive - Central Delhi** | Delhi | — | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8672522066&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -752,7 +754,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Capgemini | **FBS Customer Care Representative/Policy Support Representative - 18th Jan 2027** | Pune | 🔀 Hybrid | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9983977882&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Lokal App | **Agronomist - AgriLokal** | Bengaluru | 🏠 Remote | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1105753997&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Guidepoint | **Strategic Research Associate** | Gurugram | 🔀 Hybrid | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1794154469&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Curated Executive** | Pune | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2216939215&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Dozee | **Associate- Customer Success** | Mumbai | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2474794954&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | SBI Card | **Associate - VKYC, Support** | Gurugram | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2763440615&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Payoneer | **Supervisor** | Bengaluru | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4619173179&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -762,7 +763,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Jones Lang LaSalle (JLL) | **Guest Relationship Executive** | Kolkata | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9546929250&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Devdort | **International NON - VOICE PROCESS** | Ahmedabad / Vadodara | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1087284911&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Devdort | **Guest Relation Executive** | Ahmedabad | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1117941903&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Blink Charging Inc | **Customer Support Specialist** | Noida | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2721570981&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Devdort | **Chat Customer Service Representative** | Ahmedabad | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3102157842&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Weekday AI | **Customer Support Executive** | Ahmedabad | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4728752776&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | beyondkey | **Product Support &amp; Customer Success Executive** | Indore | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4888052962&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -797,40 +797,38 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Maersk | **Sales Operations Expert** | Airoli | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2427488712&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Bill Gosling Outsourcing | **Quality Analyst** | Gurugram | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6180403304&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | UPS | **GBS Customer Service Rep-2** | India | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7055838429&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| UPS | **GBS Customer Service Representative** | India | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7560885663&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Rippling | **Customer Support Specialist - Pay Run Management** | Bengaluru | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9039830303&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Rockwell Automation | **Customer Care Advocate** | Pune | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9942628746&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Seismic | **Support Engineer I** | Hyderabad | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4064974319&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| GroundTruth | **Customer Success Associate** | India | 🏠 Remote | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1087312412&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ethos Life | **Brand Reputation Associate** | Bengaluru | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1128481424&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Booking Holdings | **Account Executive - Bangalore** | Bengaluru | 🔀 Hybrid | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2516783980&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| BARE International | **Resource Executive (Outbound Calls) - Day Shift in MNC – 5 Days working– Mumbai** | Mumbai | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2738370915&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| FIS | **Associate II, Securities Operations** | Pune | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3665105370&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-marketing-and-communications"></a>
 
 ### Marketing and Communications
 
-89 listings · [Back to categories ↑](#browse-by-category)
+90 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Airbus India Private Limited | **VIE 2027-India-Employment Marketing Specialist-H/F** | Bengaluru | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2175907230&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Niyo | **Associate - Paid Media** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3295758071&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Eclick Softwares and Solutions Pvt Ltd | **SEO Executive - Only Experience apply** | Kolkata | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4500689073&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Heads Up For Tails | **GMB &amp; Local Google Ads Executive** | Gurugram | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5309615389&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **Performance Marketing** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1032395525&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Moshi Moshi | **Social media Executive** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1084422732&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Brainwonders | **PUBLIC RELATIONS OFFICER (PRO)** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5141010769&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cybotrix Technologies Pvt Ltd | **Digital Marketing Executive** | Chennai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6057694554&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | WOGOM | **Content &amp; Social Media Associate** | Ahmedabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9048056003&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Bacancy Services Private Limited | **Social Media Executive** | Ahmedabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1112448379&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| TVL MEDIA | **SEO Executive** | Noida | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3650624694&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Event Executive** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8333385291&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| TVL MEDIA | **Performance Marketer** | Noida | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8540313844&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| AnyMind Group | **Executive - Influencer Marketing** | Delhi | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9092706114&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Bacancy Services Private Limited | **Social Media Executive** | Ahmedabad | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1112448379&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TVL MEDIA | **SEO Executive** | Noida | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3650624694&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Event Executive** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8333385291&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TVL MEDIA | **Performance Marketer** | Noida | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8540313844&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| AnyMind Group | **Executive - Influencer Marketing** | Delhi | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9092706114&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Ontime Healthcare | **Digital Marketing Specialist Bangalore** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1005020297&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Bondscanner | **Marketing executive** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1065679995&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Ontime Healthcare | **Digital Marketing Specialist Mumbai** | Mumbai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4624217390&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Kulfi Collective | **Creative Associate \| Lego/DET** | Mumbai | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5096997762&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | 6sense | **Associate Operations Specialist** | Pune | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6253922689&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Creative Strategist** | Gurugram | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9024378057&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Aon Corporation | **IND Analyst II - C20** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9490641228&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Weekday AI | **Brand &amp; Demand Associate** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9532526058&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **New AI SEO Engineer** | Pune | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9715184345&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Adhoc Softwares | **SEO Executive** | Coimbatore | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3075997095&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Weekday AI | **Content Marketing Associate** | Bengaluru | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2217549028&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Weekday AI | **Social &amp; Content Marketing** | Mumbai | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5183080740&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -894,41 +892,46 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | MG Digital Marketing | **Social Media &amp; Performance Copywriter** | India | 🏠 Remote | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7195415360&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | 12thwonder | **Marketing Executive** | Pune | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7222204195&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Jones Lang LaSalle (JLL) | **Marketing Executive** | Hyderabad | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7376637080&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Meesho | **Assistant Manager - Performance Marketing (Kirana Club)** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1088296826&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Primetrace Technologies | **Labs- Script Writer** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1353034276&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Hello Mentor Private Limited | **B2B Marketing Executive \| 0 - 1 Years Experience \|3 - 4 LPA \| Kannada** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1369700807&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Smartsheet | **Web Production Specialist** | Bengaluru | 🏠 Remote | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2718048859&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Ginesys One | **Marketing Operations Analyst** | Bengaluru | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3194149381&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Clinogenesis Research Institute | **Digital Marketing Specialist** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4193248215&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Hello Mentor Private Limited | **B2B Marketing Executive** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5111758035&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Sony Music Entertainment | **Assistant Manager - Artist Development &amp; IPs** | Mumbai | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5323457260&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ginesys One | **Digital Content and Communications Executive** | Bengaluru | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6709617931&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Meesho | **Assistant Program Manager - Growth (Kirana Club)** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9108289856&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-human-resources-and-recruitment"></a>
 
 ### Human Resources and Recruitment
 
-86 listings · [Back to categories ↑](#browse-by-category)
+87 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Vecmocon Technologies | **HR Generalist** | Noida | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1016714972&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Johnson Controls | **HR Ops Specialist** | Pune | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1020802757&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Johnson Controls | **Specialist** | Pune | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1087618178&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Razorpay Software Private Limited | **Associate Manager, HRBP** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1458719208&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| 2coms | **Academic Counselor** | Kolkata | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3336368304&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Concentrix | **Recruiter II** | Bengaluru | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6078656817&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Thomson Reuters | **Talent Acquisition Coordinator** | Hyderabad | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7162304216&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Stripe | **People Support Associate (Talent Mobility)** | Bengaluru | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7856424523&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Eurofins | **HR Trainee – Recruitment &amp; HR Operations** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8535217062&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| AlphaSense India | **Talent Acquisition Partner** | India | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1106286947&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | KONE | **Training specialist** | Chennai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1167017236&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Hunarstreet Technologies Pvt Ltd | **HR Executive** | Navi Mumbai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1856382810&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | State Street | **Global Time Management – Associate 2** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3693650477&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Energy Products and Services | **HR Central Representative** | Kochi | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5949288905&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Gartner, Inc. | **AskHR Associate (Frontline HR Inquiry resolution)** | Gurugram | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7555412952&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Take-Two Interactive Software, Inc. | **Junior HR Technology Analyst** | Bengaluru | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9855106655&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Instawork | **HR Ops Associate - Background Verification** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1618958377&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Guidepoint | **Research Associate** | Gurugram | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2085905118&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cynet Corp | **Trainee Healthcare Recruiter** | Dehradun / Mohali | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2919422158&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| KKR | **Global Workday / HRIS - Analyst - Human Capital** | Gurugram | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3388597159&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cynet Corp | **IT Recruiter - Direct Clients** | Noida | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3427267642&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| BrowserStack | **Recruiter** | India | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6087218906&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Amazon Dev Center India - Hyderabad | **Case Mgr, CFFM \[S\]** | Hyderabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6285532698&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Amazon Development Center India Private Limited - Kerala | **Case Mgr, PPL \[S\]** | Kochi | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7044299518&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Instawork | **HR Ops Associate - Background Verification** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1618958377&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Guidepoint | **Research Associate** | Gurugram | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2085905118&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cynet Corp | **Trainee Healthcare Recruiter** | Dehradun / Mohali | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2919422158&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| KKR | **Global Workday / HRIS - Analyst - Human Capital** | Gurugram | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3388597159&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cynet Corp | **IT Recruiter - Direct Clients** | Noida | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3427267642&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| BrowserStack | **Recruiter** | India | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6087218906&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Amazon Dev Center India - Hyderabad | **Case Mgr, CFFM \[S\]** | Hyderabad | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6285532698&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Version 1 | **HR Administrator** | Bengaluru | 🏠 Remote | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1079500788&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Techglora | **Talent Acquisition Associate** | Chennai | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2584914184&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Conduent | **HR Solutions Services Associate II** | Noida | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3182208818&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Talent Acquisition Associate** | Mumbai | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3603919961&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Avalara | **Global People Operations Associate** | Pune | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3967855990&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Udaan Hotels &amp; Resorts | **Associate** | Jalpaiguri | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5949704931&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Kuku FM | **People Operations Specialist** | Mumbai | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7773940566&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -969,7 +972,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Amazon Dev Center India - Hyderabad | **Case Mgr, US-PR \[S\]** | Hyderabad | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6450336706&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Conduent | **HR Solutions Services Associate II** | Noida | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7366168168&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ADCI - Karnataka | **Case Mgr, MSK \[S\], MSK** | Bengaluru | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8590000575&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| T-Systems ICT India Pvt. Ltd. | **Team Coordinator- German Expert** | Pune | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8730320630&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Devdort | **Talent Acquisition Executive** | India | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1003010042&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Cielo | **Specialized Talent Administrator &amp; Coordinator** | Vadodara | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1312962665&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | BARE International | **HR Admin Executive** | Mumbai | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3211892627&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -992,28 +994,102 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | finastra | **People Technology Analyst** | Bengaluru | 🔀 Hybrid | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1043774833&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | DevCare solutions pvt ltd | **Trainee US Recruiter** | Chennai | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1135758622&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | TECHNAVITAS INFO INDIA PVT LTD | **Talent Acquisition Specialist / US IT Recruiter** | Vijayawada | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3545504376&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| HIC Global solutions Private limited | **IT recruiter** | Noida | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6620165179&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Enviri Corporation | **Analyst I – HRSS (French)** | Hyderabad | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7743186995&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Konecranes | **Administrator, Learning &amp; Development** | Pune | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9127284820&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Bondscanner | **HR Operations Executive** | Bengaluru | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2311621598&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| DevCare solutions pvt ltd | **US Recruiter** | Chennai | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2593893178&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Bondscanner | **HR Recruiter** | Bengaluru | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4486054040&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| DevCare solutions pvt ltd | **US Recruiter** | Chennai | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5661002832&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
+<a name="readme-category-information-technology"></a>
+
+### Information Technology
+
+67 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| illumina | **Mater Data Management Analyst** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1013574605&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| FactSet | **Product Specialist – Data Navigator** | Hyderabad | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1252728369&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| BOLD | **Support Engineer (Incident)** | Noida | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1293515084&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TaskUs | **IT Applications Analyst (Workday)** | Chennai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2739743827&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Verisk Analytics | **Business Support Analyst II** | Hyderabad | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2858562599&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **Oracle Functional Consultant** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3922471328&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Kapture CX | **Analyst – Platform Operations** | Delhi | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5030340768&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Intercontinental Exchange Holdings, Inc. | **Developer I, Corporate Systems** | Hyderabad | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5917869250&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ivanti | **Software Engineer** | India | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7937675847&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gartner, Inc. | **Associate VC Systems Analyst** | Gurugram | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8329930266&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ivanti | **Software Developer in Test** | India | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8863298597&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| UPS | **Intermediate Applications Developer- C#** | India | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1049415305&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| MAQ Software | **Systems Engineer** | Mumbai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1133863416&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Prodapt | **VSI OpenVMS Administrator** | Telangana | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3332229690&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| New Era Technology | **IT Analyst - India** | India | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5468199762&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Hexaware | **Application Support - Microsoft skills - Associate** | India | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6977025850&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ERPA | **Workday Testing Coordinator - WAC - India** | India | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1061243986&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cognizant | **SPE-Product info &amp; MDM** | Chennai | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3657003570&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Rana AI | **Telephony &amp; Voice Infrastructure Engineer (DevOps / SRE)** | India | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8152511726&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Rehlko | **AMPS Power Platform Analyst** | Pune | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1137779904&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Amgen | **Associate Cybersecurity Ops - T1 Analyst** | Hyderabad | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2089592979&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| MAQ Software | **System Engineer** | Mumbai | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2786880256&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citi | **Application Support Analyst** | Chennai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7126545972&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ivalua | **Associate Customer Application Engineer (.NET, SQL, C#)** | Pune | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1083371793&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cummins Inc. | **Database Administrator** | Pune | 🏠 Remote | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1155582632&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| MAQ Software | **System Engineer** | Mumbai | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3077935568&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Paytm | **Service Operation - Associate** | Noida | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4908223287&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| AML RightSource | **Global IT Service Desk Associate** | Noida | 🏠 Remote | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9990650407&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Premier Research | **Application Services Engineer II (Freshworks &amp; Enterprise Applications)** | India | 🏠 Remote | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1116905740&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **UCC Migration Engineer** | Bengaluru | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7618686009&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| cubic | **IT Monitoring Administrator** | Hyderabad | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7791413765&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Bosch Group | **AI Data Engineer - BPM products (Celonis, Signavio, Soroco)** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8071688928&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gruve | **L1 Database Operations Engineer (Oracle &amp; SQL Server)** | India | 🏠 Remote | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1108566514&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Modulr | **TechOps Engineer** | Mumbai | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2523368520&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| MAQ Software | **System Engineer** | Noida | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5433343234&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| MAQ Software | **System Engineer and IT** | Mumbai | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7592999821&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| sisainfosec | **ELK Admin- L1** | Bengaluru | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1137410939&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| unisys | **AIOps Engineer** | Bengaluru | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1145149930&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ampera Technologies | **Cloud Systems Administrator (Linux, Windows &amp; AWS)** | India | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1693725042&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| MAQ Software | **System Engineer** | Mumbai | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2334971326&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Quantiphi | **System Specialist- Workday** | Mumbai | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4749965881&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Quantiphi | **System Specialist- Workday** | Mumbai | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9158059788&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Zensar Technologies Ltd | **Unified Communications (UC) Engineer** | Pune | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9338480375&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| unisys | **AIOps engineer** | Bengaluru | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9938137681&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| SGS | **NGI Integration Specialist** | Hyderabad | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3202912198&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Knooviq Industries PvtLtd | **Network Support Engineer ( L1/L2 )** | Mumbai | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3709377710&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Exa | **Network Operation Centre - Tier 1** | Pune | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3990884977&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Celonis CoE Value Engineer - AICC** | Bengaluru | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4959535345&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Trainee** | Bhiwandi | — | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4319234793&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Astreya | **IT Service Management II** | Bengaluru | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3446790850&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Crowe | **IT Due Diligence Analyst** | Noida | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8221232573&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| CloudThat | **DevOps Engineer** | Mumbai | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1103181493&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Conduent | **IT Operations Associate II** | Bengaluru | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1150755793&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| unisys | **Service Management Transformation Analyst** | Bengaluru | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2347605724&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gusti Leder GmbH | **IT Administrator – First-Line Support &amp; Store IT (m/f/d) \| Remote** | Chennai / Karnataka +2 more | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1642413747&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mondelēz International | **WFM support coordinator** | India | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1808630432&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Tyson Foods | **Associate Analyst Application support MDM** | Bengaluru | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2598050255&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Datavail Infotech Pvt. Ltd. | **Junior Database Administrator** | Hyderabad | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9807846653&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Anglo-Eastern Ship Management | **IT Technical Assistant** | Navi Mumbai | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1449647258&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| JDA Software | **Support Engineer - AS400, RPGLE, CLLE &amp; DB2** | Bengaluru | 🔀 Flexible | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8856164740&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Caterpillar Inc. | **IT Analyst Applications (QAD Application Security Analyst )** | Bengaluru | 🏢 On-site | 22 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1141417777&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| BluePMS Software Solutions Pvt Ltd | **Software Implementation Engineer** | Chennai | 🏢 On-site | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3325203702&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| GHX | **Enterprise Tech Administrator I** | Hyderabad | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6682756942&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Quantiphi | **Integration Specialist - Workday** | Mumbai | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6742044352&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Capco | **Incident Management Specialist** | Bengaluru | 🔀 Hybrid | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9129887040&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Samsara | **Business Technology Engineer II** | Bengaluru | 🔀 Hybrid | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9803628357&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Papaya Global | **IT Service Desk Specialist** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1460846620&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-engineering-mechanical"></a>
 
 ### Engineering - Mechanical
 
-64 listings · [Back to categories ↑](#browse-by-category)
+65 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Applied Materials | **Mechanical Design Engineer II** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3382249223&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Zeeco | **Designer / Junior Designer - Plant 3D (Oil &amp; Gas / Process Skids)** | Mumbai | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5211851090&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ramboll | **Tekla Moduler / Designer- BIM, Structures** | Madhapur | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6831960331&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | TE Connectivity | **R&amp;D/PRODUCT DVL ENGINEER I** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1048666335&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | stryker | **Quality Assurance Engineer** | Gurugram | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1127933503&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | philips | **Site Planning Specialist** | Chennai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2417510861&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Mechanical and Electrical Technician Job.** | Birbhum | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3101802345&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Mechanical and Electrical Technician Job.** | Jhargram | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4530305426&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | copeland | **Design Engineer** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5741318089&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Johnson Matthey | **Washcoat Engineer** | Rewari | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8510988995&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| 2coms | **Transmission Line Technician (Stringing or Tower Erection)** | Delhi | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9568158930&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **Mechanical Engineer - Bottling Operations** | Madkai / Ponda | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6197002672&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Mechanical and Electrical Technician Job.** | Murshidabad | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9504794227&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | A2MAC1 | **Costing &amp; Insights Engineer -Closures, BIW, Battery** | Chennai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1030089148&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Astrome Technologies | **Mechanical QC Engineer** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1079802920&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Smiths Group | **Engineer I Wet Seal System - Pre-order** | Pune | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1093283023&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1050,7 +1126,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | ASSPL - Maharashtra - C32 | **Reliability &amp; Maintenance Engineer** | Thane | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6875760997&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ASSPL - Haryana | **Reliability &amp; Maintenance Engineer** | Gurugram | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9070804684&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ASSPL - Haryana - C77 | **Reliability &amp; Maintenance Engineer** | Gurugram | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9666089854&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| KONE | **GET (Creo Design)** | Chennai | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1123800581&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **BIM Engineer** | Chennai | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5894991825&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Mechanical and Electrical Job.** | Birbhum | 🏢 On-site | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6850588691&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | stryker | **Engineer - Should cost/Value Engineer** | Gurugram | 🏢 On-site | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5307473981&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1066,262 +1141,52 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | KaleidEO | **Thermal Engineer** | Bengaluru | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4193907546&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | newspace | **Engineer I - Propulsion** | Bengaluru | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6224655082&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Jord International | **Graduate Mechanical Engineer** | Vadodara | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7852131496&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| philips | **Manufacturing Engineer** | Pune | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1078953544&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Airbus India Private Limited | **Cabin Retrofit Solutions Engineer** | Bengaluru | 🔀 Hybrid | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1099517366&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | philips | **Manufacturing Engineer** | Pune | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1372734950&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Weekday AI | **Aerodynamics Expert - AI Training &amp; Evaluation** | India | 🏠 Remote | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4197061003&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Unbox Robotics | **Mechanical Design Engineer** | Pune | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7577119034&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cummins Inc. | **Product Design Technician - Level II - OFFC** | Pune | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4143664267&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
-<a name="readme-category-supply-chain-logistics-and-procurement"></a>
-
-### Supply Chain, Logistics and Procurement
-
-63 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Target | **Analyst – Facility Engineering &amp; Asset Management** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2499520524&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Smiths Group | **Operational Procurement Specialist MEA** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3018998760&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Take-Two Interactive Software, Inc. | **Associate, Procurement Operations** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3469077030&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| BrowserStack | **Specialist - Procurement** | Mumbai | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3663101813&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Flex | **Analyst - Procurement** | Chennai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5074647163&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Junior Procurement Specialist** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5097888587&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ABB | **Procurement Specialist** | India | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7997306873&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| TE Connectivity | **SUPPLY CHAIN SUPPORT V** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9285158054&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ford Motor | **FRV Analyst** | Chennai | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2061194219&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Caterpillar | **Executive - Logistics (9PM - 6 AM)** | Haryana | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3821077592&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Smiths Group | **Inventory Coordinator-GCN (Fixed Term Contract)** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4684102768&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Maersk | **Associate Buyer – Provisions, PPE &amp; Local Consumables** | Mumbai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7270535412&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Louis Dreyfus Company | **Executive - Execution** | Gurugram | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1141345335&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ford Motor | **Customer Contact Order Processing Analyst** | Chennai | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2107211464&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wishlink | **Logistics Associate** | Gurugram | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2827569739&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jabil | **Planner 1** | Ranjangaon | — | 6 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2701002350&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Maersk | **Customer Experience Partner - SCM** | Mumbai | — | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6518613894&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Assistant Manager** | Pune | — | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7164606419&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Maersk | **Customer Experience Agent/Associate** | Mumbai | — | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7686050616&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Executive** | Noida | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2232709162&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Columbia Sportswear | **Strategic Sourcing Specialist** | Bengaluru | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2947948050&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| IFF | **Process Specialist - Procurement Operations** | India | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4782655103&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Maersk | **Supervisor-1** | Gurugram | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5323219312&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Expeditors | **Trade Compliance Coordinator** | Hyderabad | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5563019513&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Caterpillar Inc. | **Associate Procurement Professional** | Chennai | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6010070875&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Supply Chain Expert** | India | 🏠 Remote | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6673658820&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Astreya | **Reverse Logistics Technician I** | Bengaluru | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8378997269&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mondelēz International | **o9 Supply Planning SME** | Mumbai | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9743413579&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **EHS Executive** | Gurugram | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1207319914&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Transport Coordinator** | Hyderabad | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3855225875&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Transport Executive** | Bengaluru | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4156025485&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Driver Logistics LLP | **Logistics Executive** | Kannur | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5202789292&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Astreya | **Forward logistics technician 1** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6354546173&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Driver Logistics LLP | **Logistics Executive** | Kochi | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7245124905&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Blitz | **Hub Incharge - Kolkata** | Kolkata | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2106130341&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| unisys | **Analyst - Supply and Demand Planning** | Bengaluru | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8673210500&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Saadaa | **Buying and Merchandising Executive** | Jaipur | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1035312762&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| illumina | **Assoc Buyer/Planner** | Bengaluru | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4067067093&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| UPS | **Officer** | India | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5263358871&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Caterpillar Inc. | **Associate Procurement Professional** | Chennai | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6531556447&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Caterpillar Inc. | **Associate Procurement Professional** | Thiruvallur | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7579537045&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Caterpillar Inc. | **Associate Purchasing Analyst** | Thiruvallur | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7785824283&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Heads Up For Tails | **Import Export Associate** | Gurugram | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9337210476&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Caterpillar | **Logistics Executive (9PM - 6 AM)** | Haryana | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2310592851&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Maersk | **Claims Adjuster** | Mumbai | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6815582803&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Flex | **Analyst - GBS Procurement** | Chennai | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8308657326&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Maersk | **Ocean Customer Experience Specialist** | Chennai | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8987708751&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Dow Chemical International Pvt Ltd | **Campus 2027 - Supply Chain Rotational Program** | Mumbai | — | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8741703814&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Associate** | Hyderabad | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4106988790&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Blitz | **Control Tower Executive** | Bengaluru | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7665946172&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Conduent | **Accounting Services Associate II** | Kochi | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1002606916&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Applied Materials | **Materials Project Mgt** | Bengaluru | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7006944336&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Driver Logistics LLP | **Logistics Executive** | Bengaluru | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2546156904&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Driver Logistics LLP | **Logistics Executive** | Vijayawada | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8850642890&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wesco | **Analyst - Sourcing** | Pune | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1480216452&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Associate** | Ahmedabad | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2678766392&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vertiv Group Corporation | **Warehousing Analyst** | Pune | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4554078707&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **INVENTORY EXECUTIVE** | Pune | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1085108799&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Executive Assistant** | Gurugram | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1605659840&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| SolarEdge | **Material Planner** | Bengaluru | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1972289007&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Associate** | Hyderabad | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9809868800&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Analog Devices, Inc. | **Associate Buyer, Procurement** | Gandhinagar | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3238952926&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Eurofins | **Process Associate** | Bengaluru | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1076195713&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
-<a name="readme-category-operations"></a>
-
-### Operations
-
-62 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Citi | **Fraud Operations Specialist** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1080222519&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| NCR Atleos | **Partner Services Associate** | Mumbai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5108417423&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Intercontinental Exchange Holdings, Inc. | **Notary Support Associate** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6535713363&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Envoy Global, Inc. | **Associate, Operations Support Center** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7776846025&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Citi | **Cheque Returns Processing Specialist C04** | Pune | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8256640643&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Bank of America | **Analyst - GBS** | Mumbai | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2609564164&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Soft Service Executive** | Hyderabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3968991844&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Continuous Improvement Coordinator- APAC** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5138397423&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Building Operations, Facilities Services** | Hyderabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5342762742&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Workplace Experience Enabler** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8208981345&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Business Support, Business Operations** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8472977202&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Housekeeping Executive** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9608208362&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| AlphaGrep Securities | **Devops Engineer** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1130231416&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| fedex | **Customer Service Representative Associate** | India / Mumbai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1909041534&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| athenahealth | **Operations Analyst** | Chennai | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3172670165&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Field Coordinator** | Mandi | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5833846671&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Executive** | Bhiwandi | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8081073139&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Workplace Delivery Coordinator-2** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8105800202&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **F&amp;B Executive** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8569530395&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Mining Supervisor.** | Jhargram | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8817698047&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| awfis | **Guest Relation Executive** | Delhi | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3178600850&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| KONE | **Associate Engineer - Stores** | Chennai | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3827557241&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Kaseya | **Provisioning Analyst I​** | Bengaluru | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5558324032&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Citi | **Operations Support Analyst** | Pune | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5764767195&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Food &amp; Beverage Executive** | Bengaluru | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6951988143&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| eClerx Services Ltd | **Associate Process Manager** | Mumbai | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7429177368&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Paytm | **Settlement Holds Associate - Noida** | Noida | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1190127412&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Transport Executive** | Mumbai | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2453574344&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **ATM Field Executive in Bankura.** | Bankura | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9224964596&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Picker** | Pune | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1090749989&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Concentrix | **Associate, WFM Real Time Management** | Hyderabad | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1145332100&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| fedex | **Customer Care Representative-Associate** | India / Gurugram | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3814292582&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Graviton Research Capital LLP | **Central Execution Trader** | Gandhinagar | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4969881451&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Citi | **Ref Data Mgmt Rep 5 - C05 - Gurugram** | Gurugram | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7465920864&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| The Nielsen Company | **Data Operations Coordinator II** | Bengaluru | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9998751417&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| GHX | **Document Intelligence Analyst II** | Hyderabad | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1111533174&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Nutrabay | **Associate- Site Operations** | Gurugram | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3266791166&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Transport Executive** | Pune | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9571267385&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Rockwell Automation | **Project Administrator** | Noida | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1065078555&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Transport Executive** | Hyderabad | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1098822407&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Project Coordinator, Sustainable Operations** | Gurugram | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9899557183&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Blitz | **Rapid Task Force** | Gurugram / Bengaluru | — | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5431888598&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Associate** | Bhiwandi | — | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5917525370&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| CleanHarbors | **Associate I -Pricing** | Hyderabad | 🏢 On-site | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4710660135&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ASSPL - Uttar Pradesh | **Reliability &amp; Maintenance Engineer** | Lucknow | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4547275919&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Concentrix | **Team Leader, Operations** | Bengaluru | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6249865380&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Assistant Property Manager CRM** | Mumbai | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6378880650&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Flix | **Bus Host - Hyderabad (Contractual)** | Hyderabad | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9395584038&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Paytm | **Online Risk Ops - Noida** | Noida | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9684084540&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Anglo-Eastern Ship Management | **Marine Personnel Assistant (Documentation Cell)** | Mumbai | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9719410477&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Target | **Marketplace Support &amp; Capability Development Specialist** | Bengaluru | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4057281452&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Rentokil Initial | **Service Planner - Dehradun** | Dehradun | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1091510078&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Facility Executive - Soft Services** | Gurugram | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3166782311&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Nurture Xcel | **Executive Assistant** | Mumbai | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3847224951&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Gartner, Inc. | **Assoc Svcs Business Analyst- Content Review** | Gurugram | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1052798553&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Voizworks | **Customer support Executive** | Bengaluru | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1170417761&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Rippling | **Benefits Operations Associate** | Bengaluru | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5102780380&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| AAVATAR DESIGN | **Ecommerce Operations Executive** | Mumbai | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6120041668&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Amgen | **Data Scientist (US Value &amp; Access Insights)** | Hyderabad | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9929974396&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Navan | **WFM Real Time Traffic Analyst** | Delhi | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5523768997&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| American Chase | **Process Coordinator** | Indore | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8164860324&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Reconnect Energy Solutions Limited | **Operations Executive** | Bengaluru | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4642981653&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
-<a name="readme-category-information-technology"></a>
-
-### Information Technology
-
-60 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| UPS | **Intermediate Applications Developer- C#** | India | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1049415305&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Prodapt | **VSI OpenVMS Administrator** | Telangana | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3332229690&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| New Era Technology | **IT Analyst - India** | India | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5468199762&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Johnson Controls | **Service Now Jr. Admin** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6588253127&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ERPA | **Workday Testing Coordinator - WAC - India** | India | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1061243986&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Alcon | **Associate II, Network &amp; Server Operations (T) - NOC Analyst** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1095612265&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cognizant | **SPE-Product info &amp; MDM** | Chennai | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3657003570&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cloudera | **Infrastructure Automation Engineer** | Bengaluru | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7596717495&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Rehlko | **AMPS Power Platform Analyst** | Pune | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1137779904&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Analog Devices, Inc. | **Associate Analyst, Applications Programming** | Gandhinagar | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1217712968&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Amgen | **Associate Cybersecurity Ops - T1 Analyst** | Hyderabad | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2089592979&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| MAQ Software | **System Engineer** | Mumbai | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2786880256&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Citi | **Application Support Analyst** | Chennai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7126545972&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ford Motor | **Python AI Developer** | Chennai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9875455906&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ivalua | **Associate Customer Application Engineer (.NET, SQL, C#)** | Pune | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1083371793&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cummins Inc. | **Database Administrator** | Pune | 🏠 Remote | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1155582632&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| MAQ Software | **System Engineer** | Mumbai | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3077935568&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| MicroStrategy | **Application Security Engineer** | Pune | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4080921938&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| AML RightSource | **Global IT Service Desk Associate** | Noida | 🏠 Remote | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9990650407&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Premier Research | **Application Services Engineer II (Freshworks &amp; Enterprise Applications)** | India | 🏠 Remote | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1116905740&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **UCC Migration Engineer** | Bengaluru | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7618686009&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| cubic | **IT Monitoring Administrator** | Hyderabad | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7791413765&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Bosch Group | **AI Data Engineer - BPM products (Celonis, Signavio, Soroco)** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8071688928&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Gruve | **L1 Database Operations Engineer (Oracle &amp; SQL Server)** | India | 🏠 Remote | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1108566514&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Modulr | **TechOps Engineer** | Mumbai | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2523368520&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| MAQ Software | **System Engineer** | Noida | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5433343234&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| MAQ Software | **System Engineer and IT** | Mumbai | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7592999821&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| sisainfosec | **ELK Admin- L1** | Bengaluru | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1137410939&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| unisys | **AIOps Engineer** | Bengaluru | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1145149930&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ampera Technologies | **Cloud Systems Administrator (Linux, Windows &amp; AWS)** | India | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1693725042&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| MAQ Software | **System Engineer** | Mumbai | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2334971326&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Quantiphi | **System Specialist- Workday** | Mumbai | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4749965881&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Quantiphi | **System Specialist- Workday** | Mumbai | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9158059788&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Zensar Technologies Ltd | **Unified Communications (UC) Engineer** | Pune | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9338480375&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| unisys | **AIOps engineer** | Bengaluru | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9938137681&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| SGS | **NGI Integration Specialist** | Hyderabad | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3202912198&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Knooviq Industries PvtLtd | **Network Support Engineer ( L1/L2 )** | Mumbai | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3709377710&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Exa | **Network Operation Centre - Tier 1** | Pune | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3990884977&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Celonis CoE Value Engineer - AICC** | Bengaluru | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4959535345&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Trainee** | Bhiwandi | — | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4319234793&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Astreya | **IT Service Management II** | Bengaluru | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3446790850&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Crowe | **IT Due Diligence Analyst** | Noida | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8221232573&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| CloudThat | **DevOps Engineer** | Mumbai | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1103181493&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Conduent | **IT Operations Associate II** | Bengaluru | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1150755793&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| unisys | **Service Management Transformation Analyst** | Bengaluru | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2347605724&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Gusti Leder GmbH | **IT Administrator – First-Line Support &amp; Store IT (m/f/d) \| Remote** | Chennai / Karnataka +2 more | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1642413747&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mondelēz International | **WFM support coordinator** | India | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1808630432&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Tyson Foods | **Associate Analyst Application support MDM** | Bengaluru | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2598050255&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Datavail Infotech Pvt. Ltd. | **Junior Database Administrator** | Hyderabad | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9807846653&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Anglo-Eastern Ship Management | **IT Technical Assistant** | Navi Mumbai | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1449647258&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| JDA Software | **Support Engineer - AS400, RPGLE, CLLE &amp; DB2** | Bengaluru | 🔀 Flexible | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8856164740&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Caterpillar Inc. | **IT Analyst Applications (QAD Application Security Analyst )** | Bengaluru | 🏢 On-site | 22 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1141417777&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| BluePMS Software Solutions Pvt Ltd | **Software Implementation Engineer** | Chennai | 🏢 On-site | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3325203702&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| eClerx Services Ltd | **Analyst** | Mumbai | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5215287609&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| GHX | **Enterprise Tech Administrator I** | Hyderabad | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6682756942&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Quantiphi | **Integration Specialist - Workday** | Mumbai | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6742044352&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Capco | **Incident Management Specialist** | Bengaluru | 🔀 Hybrid | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9129887040&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Samsara | **Business Technology Engineer II** | Bengaluru | 🔀 Hybrid | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9803628357&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Papaya Global | **IT Service Desk Specialist** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1460846620&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Capgemini | **FBS Application Developer I - Guidewire** | Hyderabad / Pune | 🔀 Hybrid | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9347059191&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-data-and-analytics"></a>
 
 ### Data and Analytics
 
-59 listings · [Back to categories ↑](#browse-by-category)
+64 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| ZoomInfo Technologies LLC | **Research Analyst I** | Chennai | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1050999168&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| lseg | **Sustainable Investment/ESG Data Analyst** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2156017548&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| lseg | **Content Analyst** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4667508077&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WM Logistics India Private Ltd | **India Analyst, Process** | Indore | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6658536179&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citi | **SAS Python Business Analytics Analyst** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7110196331&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gartner, Inc. | **Associate Data Analyst** | Gurugram | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8912638889&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gartner, Inc. | **Associate Data Analyst** | Gurugram | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9359445822&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Akamai | **Data Engineer II** | Bengaluru | 🏠 Remote | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9402785501&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Aristocrat | **Data Steward &amp; Remediation Analyst** | Gurugram | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9652474728&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | lseg | **Content Analyst - French Language** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1079621850&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | lseg | **Content Analyst** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1447862089&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Razorpay Software Private Limited | **Associate Business Analyst** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2857582748&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Wells Fargo | **Analytics Consultant** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4795118310&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Aeratechnology | **Associate Data Scientist – Modeling, Analytics &amp; Pipelines** | Pune | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5123438953&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | NatWest Group | **Data Engineer** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6966894250&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Data Management Analyst** | Hyderabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1098409340&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| lseg | **Equity Index Data Analyst** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1376699045&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| The Nielsen Company | **AI / ML Data Scientist I** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1706489387&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| BlackRock | **Analyst, Data Management** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2800880331&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| WM Logistics India Private Ltd | **India Analyst, Process** | Indore | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5827142415&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Citi | **Data Engineer - Big Data, Spark, Python, and Scala** | Gurugram | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8171835859&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Z1tech | **Associate - Product Management** | Gurugram | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8584315127&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| NICE | **Data Scientist, Actimize(Python, ML)** | Pune | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9992490557&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| S&amp;P Global | **Data Analyst** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2029062588&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Empower | **Analyst Investment Reporting Empower** | Bangalore Urban | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2533419120&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| stryker | **Data Analytics, Analyst** | Gurugram | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8330316899&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| lseg | **Equity Index Data Analyst** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1376699045&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| The Nielsen Company | **AI / ML Data Scientist I** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1706489387&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| BlackRock | **Analyst, Data Management** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2800880331&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WM Logistics India Private Ltd | **India Analyst, Process** | Indore | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5827142415&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citi | **Data Engineer - Big Data, Spark, Python, and Scala** | Gurugram | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8171835859&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Z1tech | **Associate - Product Management** | Gurugram | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8584315127&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| NICE | **Data Scientist, Actimize(Python, ML)** | Pune | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9992490557&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | NetCom Learning | **RevOps Analyst** | Hyderabad | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2808625304&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Hexaware | **Capital Market Corporate Know Your Customer Team Member-BPS** | India | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6994887592&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Citi | **Data Analyst - SAS and SQL** | Gurugram | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7143022724&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | The Nielsen Company | **AI / ML Data Scientist II** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7279789753&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Hexaware | **Capital Market Custody Operations Team Member-BPS** | India | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7813513955&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Risk Analyst** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9893952835&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Hitachi Solutions | **Power BI Developer** | Pune | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1063157801&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Bank of America | **Assistant Manager** | Mumbai | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1361659924&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ISS STOXX GmbH | **Climate Research Analyst** | Mumbai | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3515043134&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | lseg | **Content Analyst** | Bengaluru | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4229993745&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Innovaccer Analytics | **20-Data Analyst** | Noida | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6276858025&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Take-Two Interactive Software, Inc. | **Data Engineer** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1778268085&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | webklipper | **Growth Analyst** | Bengaluru / Gurugram +1 more | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2111883951&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| FULL Creative | **Jr. Operations Analyst** | Chennai | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2784374351&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Wells Fargo | **Risk Analytics Consultant - Product &amp; Valuation Control Analyst** | Bengaluru | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4823294151&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Revenue Optimization | **Business Analyst** | Mumbai / Navi Mumbai | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5049978776&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | NielsenIQ | **Research Associate** | Vadodara | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7713391286&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1353,24 +1218,102 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Sigmoid (India) | **Data Scientist** | Bengaluru | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5307870409&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Bosch Group | **Power BI Developer** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3233692122&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
+<a name="readme-category-operations"></a>
+
+### Operations
+
+61 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Gartner, Inc. | **Operations Specialist -Microsoft Office ,Excel** | Gurugram | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5650578390&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citi | **Ops Support Specialist** | Pune | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8788914414&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citi | **KYC Operations Analyst** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8791510565&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citi | **Fraud Operations Specialist** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1080222519&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Facility Executive** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5682377000&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Intercontinental Exchange Holdings, Inc. | **Notary Support Associate** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6535713363&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Envoy Global, Inc. | **Associate, Operations Support Center** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7776846025&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citi | **Cheque Returns Processing Specialist C04** | Pune | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8256640643&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Bank of America | **Analyst - GBS** | Mumbai | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2609564164&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Soft Service Executive** | Hyderabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3968991844&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Continuous Improvement Coordinator- APAC** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5138397423&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Building Operations, Facilities Services** | Hyderabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5342762742&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Workplace Experience Enabler** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8208981345&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Business Support, Business Operations** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8472977202&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Housekeeping Executive** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9608208362&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| AlphaGrep Securities | **Devops Engineer** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1130231416&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| fedex | **Customer Service Representative Associate** | India / Mumbai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1909041534&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| athenahealth | **Operations Analyst** | Chennai | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3172670165&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Field Coordinator** | Mandi | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5833846671&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Executive** | Bhiwandi | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8081073139&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Workplace Delivery Coordinator-2** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8105800202&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **F&amp;B Executive** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8569530395&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Mining Supervisor.** | Jhargram | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8817698047&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| awfis | **Guest Relation Executive** | Delhi | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3178600850&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| KONE | **Associate Engineer - Stores** | Chennai | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3827557241&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Kaseya | **Provisioning Analyst I​** | Bengaluru | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5558324032&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citi | **Operations Support Analyst** | Pune | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5764767195&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Food &amp; Beverage Executive** | Bengaluru | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6951988143&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| eClerx Services Ltd | **Associate Process Manager** | Mumbai | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7429177368&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Paytm | **Settlement Holds Associate - Noida** | Noida | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1190127412&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **ATM Field Executive in Bankura.** | Bankura | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9224964596&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Picker** | Pune | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1090749989&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Concentrix | **Associate, WFM Real Time Management** | Hyderabad | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1145332100&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| fedex | **Customer Care Representative-Associate** | India / Gurugram | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3814292582&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Graviton Research Capital LLP | **Central Execution Trader** | Gandhinagar | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4969881451&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Citi | **Ref Data Mgmt Rep 5 - C05 - Gurugram** | Gurugram | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7465920864&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| The Nielsen Company | **Data Operations Coordinator II** | Bengaluru | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9998751417&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| GHX | **Document Intelligence Analyst II** | Hyderabad | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1111533174&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Nutrabay | **Associate- Site Operations** | Gurugram | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3266791166&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Transport Executive** | Pune | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9571267385&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Rockwell Automation | **Project Administrator** | Noida | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1065078555&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Transport Executive** | Hyderabad | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1098822407&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Project Coordinator, Sustainable Operations** | Gurugram | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9899557183&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Blitz | **Rapid Task Force** | Gurugram / Bengaluru | — | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5431888598&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Associate** | Bhiwandi | — | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5917525370&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| CleanHarbors | **Associate I -Pricing** | Hyderabad | 🏢 On-site | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4710660135&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ASSPL - Uttar Pradesh | **Reliability &amp; Maintenance Engineer** | Lucknow | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4547275919&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Concentrix | **Team Leader, Operations** | Bengaluru | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6249865380&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Assistant Property Manager CRM** | Mumbai | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6378880650&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Flix | **Bus Host - Hyderabad (Contractual)** | Hyderabad | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9395584038&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Paytm | **Online Risk Ops - Noida** | Noida | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9684084540&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Anglo-Eastern Ship Management | **Marine Personnel Assistant (Documentation Cell)** | Mumbai | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9719410477&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Target | **Marketplace Support &amp; Capability Development Specialist** | Bengaluru | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4057281452&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Rentokil Initial | **Service Planner - Dehradun** | Dehradun | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1091510078&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Facility Executive - Soft Services** | Gurugram | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3166782311&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Nurture Xcel | **Executive Assistant** | Mumbai | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3847224951&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gartner, Inc. | **Assoc Svcs Business Analyst- Content Review** | Gurugram | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1052798553&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Voizworks | **Customer support Executive** | Bengaluru | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1170417761&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Rippling | **Benefits Operations Associate** | Bengaluru | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5102780380&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| AAVATAR DESIGN | **Ecommerce Operations Executive** | Mumbai | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6120041668&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Amgen | **Data Scientist (US Value &amp; Access Insights)** | Hyderabad | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9929974396&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
 <a name="readme-category-administrative-and-office-support"></a>
 
 ### Administrative and Office Support
 
-54 listings · [Back to categories ↑](#browse-by-category)
+59 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Jones Lang LaSalle (JLL) | **Front Office Executive** | Navi Mumbai | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4450122341&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| equiniti | **Process Executive** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4766345920&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Front Office Executive** | Hyderabad | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5916441902&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ISS Group Holdings Limited | **India - CLS Operations Executive** | Mumbai | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9707244618&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Applied Materials | **Order Management** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9943526192&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Aon Corporation | **IND Admin Analyst II Health** | Gurugram | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1043432071&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Business Profile Data Entry Operator (Work From Home)** | Durgapur | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3517525072&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Business Profile Data Entry Operator (Work From Home)** | Asansol | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4294113410&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Business Profile Data Entry Operator (Work From Home)** | Medinipur | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4596811874&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Aon Corporation | **Proposal Specialist - Standard** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6453898017&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Jones Lang LaSalle (JLL) | **Front Office Executive** | Mumbai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8911209455&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | First American (India) | **Process Associate** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9646584304&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Business Profile Data Entry Operators, data Entry** | Murshidabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1002431145&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Business Profile Data Entry Operators, data Entry** | Jhargram | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7498922187&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| AXA | **Business Support &amp; Events Coordinator** | Gurugram | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9352086699&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Enigmasoft Technologies Pvt. Ltd. | **Data Entry Administrator** | Panjim | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9574337485&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Gartner, Inc. | **Contracts Support Assistant** | Gurugram | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9708887244&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Business Profile Data Entry Operators, data Entry** | Birbhum | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9958972350&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Business Profile Data Entry Operators, data Entry** | Murshidabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1002431145&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Business Profile Data Entry Operators, data Entry** | Jhargram | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7498922187&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| AXA | **Business Support &amp; Events Coordinator** | Gurugram | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9352086699&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Enigmasoft Technologies Pvt. Ltd. | **Data Entry Administrator** | Panjim | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9574337485&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gartner, Inc. | **Contracts Support Assistant** | Gurugram | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9708887244&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Business Profile Data Entry Operators, data Entry** | Birbhum | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9958972350&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Jones Lang LaSalle (JLL) | **Workplace Experience Coordinator** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4072536768&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Jones Lang LaSalle (JLL) | **Front office Executive** | Hyderabad | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4730262452&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Anglo-Eastern Ship Management | **Marine Personnel Assistant (Temp)** | Mumbai | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4821630150&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1393,11 +1336,11 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | THF | **Office Assistant** | Delhi | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4707174704&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Business Profile Data Entry Operators.** | Bankura | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9032204991&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Votar Data Entry Operator (Work from Home)** | Bankura | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9494752659&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Front Office Executive** | Mumbai | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5552302309&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | UPS | **Financial Admin Assistant-5** | India | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9940034978&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Jones Lang LaSalle (JLL) | **Front Office Executive** | Bengaluru | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1067308836&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Aon Corporation | **Analyst II- UK Pension Administration Operations** | Gurugram | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7463531821&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | TRS Forms &amp; Services Pvt Ltd | **Scanning Operator - Chennai Location - Kannathur** | Delhi | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7805777935&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Maersk | **Contract Data Quality &amp; Maintenance Specialist - Europe &amp; India, Middle East, Africa** | Airoli | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2183923142&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | mantra4change | **Executive Assistant to CEO** | Bengaluru | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3419721430&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Stance Health | **Receptionist** | Bengaluru | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8514920421&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Business Profile Data Entry Work From Home Job.** | Manvi | 🏢 On-site | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3342744134&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1412,84 +1355,89 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Coface | **International Customer Support Specialist in BI BO** | Bengaluru | 🔀 Hybrid | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2621097410&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Codal | **Admin Executive** | Ahmedabad | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2803138873&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | THF | **Office Assistant** | Gurugram | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1101087648&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| 66degrees | **Order Management Specialist (Google Workspace)** | India | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2974513338&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cushman &amp; Wakefield | **Community Host** | Chennai | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3708353356&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Datamark, Inc. | **Back Office Supervisor** | Chennai | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5695528444&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
-<a name="readme-category-technical-support"></a>
+<a name="readme-category-supply-chain-logistics-and-procurement"></a>
 
-### Technical Support
+### Supply Chain, Logistics and Procurement
 
-50 listings · [Back to categories ↑](#browse-by-category)
+52 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| ChargePoint | **Associate Technical Support Engineer** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2564314883&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| redhat | **Associate Technical Support Engineer** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3086177128&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| NCR Atleos | **Customer Engineer** | India | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4103943907&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Zensar Technologies Ltd | **DESKTOP/LAPTOP/MAC OPERATING SYSTEM-DESKTOP SUPPORT** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9938655503&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| unisys | **NOC Engineer** | Hyderabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1085717000&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Keywords Studios | **Tech Support Engineer I** | Pune | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1734057303&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| NielsenIQ | **Associate Support Specialist** | Pune | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3850382616&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| trellix | **Associate Technical Support Engineer** | Bengaluru | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5441727179&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Medhavi | **Executive – IT Support** | Dhanbad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8115340923&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Syniverse | **Network Operations Center Analyst** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1542528060&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Syndigo | **Product Support Engineer 1** | Bengaluru | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2894279670&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Edwards Lifesciences | **Assoc Analyst, Business Systems, Salesforce** | Pune | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7899490515&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Gartner, Inc. | **Specialist, Applications** | Gurugram | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8455583167&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| AVI-SPL | **Onsite Audio Visual Support Technician** | Bengaluru | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1007361786&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| JDA Software | **Support Engineer 1 - BY TMS/Blue Yonder Transportation Management** | Coimbatore | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1033555477&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| AVI-SPL | **Onsite Audio Visual Support Technician** | Bengaluru | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1090327878&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| techdome | **Technical Support Executive (US Pacific Time Shift)** | Hyderabad | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3832053469&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Anglo-Eastern Ship Management | **Vessel IT Service Associat** | Navi Mumbai | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7866923014&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Q2 | **Application Support Developer** | Bengaluru | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1036129540&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| AppsFlyer | **Associate Support Engineer** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1105146050&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Tekion | **Network Operation Engineer 1** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2334198571&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| FULL Creative | **Jr System Engineer** | Chennai | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3812086296&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Caterpillar Inc. | **Digital Tech Support Analyst** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5343901508&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| NielsenIQ | **Technical Support Specialist** | Pune | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6565500118&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Twilio | **Technical Support Engineer 2** | India | 🏠 Remote | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2082577065&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Astreya | **AV Technician II** | Hyderabad | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4221012927&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| JFrog | **Developer Support Engineer (EMEA Shift)** | Bengaluru | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6758025135&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| QAD, Inc. | **Support Engineer** | Pune | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7523198820&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Ensono | **Associate Applications Support Specialist** | Hyderabad | 🔀 Hybrid | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6976115099&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Sapiens | **Analyst(Service Desk)** | Bengaluru | 🔀 Hybrid | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3822139524&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| AVI-SPL | **Technical Support Representative** | Mumbai Suburban | — | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5274625868&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| BitGo | **Technical Support Engineer - AMER** | India | 🏢 On-site | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9565656735&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Sabre | **Product Support Analyst I** | Bengaluru | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1078897589&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vendavo | **Technical Support Engineer II – Channel Data Management (CDM)** | Hyderabad | 🏠 Remote | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3185980059&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| HackerRank | **Technical Support &amp; Solutions Engineer** | India | 🔀 Hybrid | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3063305529&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Aeratechnology | **Associate Developer Support Engineer** | Pune | 🔀 Hybrid | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3844371517&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| NCR Atleos | **Incident Management** | Mumbai | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1100526980&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Care Infotech | **Desktop Sunspot Engineer** | Mumbai | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3393567905&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Zenius IT Services Pvt Ltd | **Network Engineer** | Hyderabad | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4017031076&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Care Infotech | **Desktop Suupot Enginer** | Hyderabad | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3895162584&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Pditechnologies | **Customer Support Analyst ( Night Shift )** | Chennai / Hyderabad +1 more | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4409329937&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Saviynt | **Technical Support Engineer -** | Bengaluru | 🔀 Hybrid | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4437905988&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Application Support Engineer** | Bengaluru | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1619147717&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Kaseya | **Technical Support Engineer** | Bengaluru | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8443561927&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| JDA Software | **Support Engineer 2- Batch Monitoring - Airflow DAG Monitoring, Snowflake** | Coimbatore | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3618672622&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Papaya Global | **IT Service Desk Specialist - Night Shift** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6305588520&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Syndigo | **Product Support Engineer II** | Bengaluru | 🔀 Hybrid | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6545469251&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Snowflake | **Cloud Support Engineer (Night Shift)** | Pune | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7373195578&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Onit | **Solution Engineer** | Pune | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8717331124&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| unisys | **Technical Service Desk Analyst L1** | Bengaluru | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5175659755&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Nordson | **Associate I, Material Planner** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1147588450&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Maersk | **Customer Experience Partner - SCM** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2497198350&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Smiths Group | **Operational Procurement Specialist APAC** | Pune | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3380399853&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| saladdays | **Warehouse Executive** | Gurugram | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1940599154&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Smiths Group | **Operational Procurement Specialist MEA** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3018998760&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Junior Procurement Specialist** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5097888587&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Caterpillar | **Executive - Logistics (9PM - 6 AM)** | Haryana | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3821077592&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Smiths Group | **Inventory Coordinator-GCN (Fixed Term Contract)** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4684102768&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Maersk | **Associate Buyer – Provisions, PPE &amp; Local Consumables** | Mumbai | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7270535412&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wishlink | **Logistics Associate** | Gurugram | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2827569739&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Assistant Manager** | Pune | — | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7164606419&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Executive** | Noida | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2232709162&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Columbia Sportswear | **Strategic Sourcing Specialist** | Bengaluru | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2947948050&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| IFF | **Process Specialist - Procurement Operations** | India | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4782655103&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Maersk | **Supervisor-1** | Gurugram | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5323219312&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Expeditors | **Trade Compliance Coordinator** | Hyderabad | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5563019513&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Caterpillar Inc. | **Associate Procurement Professional** | Chennai | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6010070875&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **Supply Chain Expert** | India | 🏠 Remote | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6673658820&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Astreya | **Reverse Logistics Technician I** | Bengaluru | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8378997269&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mondelēz International | **o9 Supply Planning SME** | Mumbai | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9743413579&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **EHS Executive** | Gurugram | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1207319914&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Transport Coordinator** | Hyderabad | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3855225875&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Transport Executive** | Bengaluru | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4156025485&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Driver Logistics LLP | **Logistics Executive** | Kannur | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5202789292&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Astreya | **Forward logistics technician 1** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6354546173&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Driver Logistics LLP | **Logistics Executive** | Kochi | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7245124905&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Blitz | **Hub Incharge - Kolkata** | Kolkata | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2106130341&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| unisys | **Analyst - Supply and Demand Planning** | Bengaluru | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8673210500&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Saadaa | **Buying and Merchandising Executive** | Jaipur | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1035312762&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| illumina | **Assoc Buyer/Planner** | Bengaluru | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4067067093&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| UPS | **Officer** | India | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5263358871&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Caterpillar Inc. | **Associate Procurement Professional** | Chennai | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6531556447&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Caterpillar Inc. | **Associate Procurement Professional** | Thiruvallur | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7579537045&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Caterpillar Inc. | **Associate Purchasing Analyst** | Thiruvallur | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7785824283&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Heads Up For Tails | **Import Export Associate** | Gurugram | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9337210476&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Caterpillar | **Logistics Executive (9PM - 6 AM)** | Haryana | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2310592851&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Maersk | **Claims Adjuster** | Mumbai | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6815582803&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Flex | **Analyst - GBS Procurement** | Chennai | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8308657326&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Dow Chemical International Pvt Ltd | **Campus 2027 - Supply Chain Rotational Program** | Mumbai | — | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8741703814&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Associate** | Hyderabad | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4106988790&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Blitz | **Control Tower Executive** | Bengaluru | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7665946172&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Conduent | **Accounting Services Associate II** | Kochi | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1002606916&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Applied Materials | **Materials Project Mgt** | Bengaluru | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7006944336&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Driver Logistics LLP | **Logistics Executive** | Bengaluru | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2546156904&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Driver Logistics LLP | **Logistics Executive** | Vijayawada | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8850642890&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wesco | **Analyst - Sourcing** | Pune | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1480216452&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vertiv Group Corporation | **Warehousing Analyst** | Pune | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4554078707&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **INVENTORY EXECUTIVE** | Pune | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1085108799&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Executive Assistant** | Gurugram | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1605659840&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| SolarEdge | **Material Planner** | Bengaluru | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1972289007&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Associate** | Hyderabad | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9809868800&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Analog Devices, Inc. | **Associate Buyer, Procurement** | Gandhinagar | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3238952926&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-accounting-and-auditing"></a>
 
 ### Accounting and Auditing
 
-49 listings · [Back to categories ↑](#browse-by-category)
+51 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Versatile.club | **Junior Accountant** | Bengaluru | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1877375167&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WM Logistics India Private Ltd | **Oct&#39;26: Cash Apps - India Junior Analyst, Process** | Gurugram | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2142234994&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| RSM | **TESS Specialist** | Hyderabad | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3754310355&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| SS&amp;C Technologies | **Associate Manager** | Gurugram | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5878760404&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Versatile.club | **Accounts and Audit Executive (International Accounting)** | Bengaluru | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9667413796&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ihl | **Bookeeper- Quickbooks Certified- Bangalore WFO** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3074935806&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Maersk | **A2 Accounting Associate** | Chennai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4325825683&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Conduent | **Accounting Services Associate I** | Kochi | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5326575633&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| WM Logistics India Private Ltd | **Jul&#39;26 : Area Support - India Junior Analyst, Process** | Gurugram | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6315122179&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Crowe | **Federal Tax Consulting Services Associate** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8204048712&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Versatile.club | **CA Articleship Opportunity** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1016554313&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Team Pumpkin | **Accounts Executive** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1099944536&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| BNY Mellon | **Specialist, Accountant Representative II** | Pune | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8612225694&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| BNY Mellon | **Associate, Accountant** | Pune | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9571731888&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Versatile.club | **CA Articleship Opportunity** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1016554313&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Team Pumpkin | **Accounts Executive** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1099944536&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Accountant Office Job** | Kulti | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8297413578&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Accountant Office Job in Asansol.** | Asansol | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2395331970&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | McDermott Middle East, Inc. | **Associate Accts Payable Administrator** | Chennai | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3539517426&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1503,7 +1451,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Interhire Solutions | **Accountant** | Mumbai | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4942256116&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | WM Logistics India Private Ltd | **Dec&#39;26 India Analyst, Process** | Indore | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1021658818&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Versatile.club | **Article Assistant (CA / CMA) - International Accounting** | Bengaluru | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1044495674&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| eClerx Services Ltd | **Associate Process Manager** | Pune | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4619526134&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | WM Logistics India Private Ltd | **Dec&#39;26 WMHS Email Support** | Indore | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5159782270&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | The Economist Group | **Group Business Accountant** | Gurugram | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9937025581&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | WM Logistics India Private Ltd | **Dec&#39;26 SBS Customer Service** | Indore | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1069937064&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1518,9 +1465,7 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Amex GBT | **Account Analyst-Centralised Accounting** | Gurugram | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1121427362&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Innolia Energy Pvt Ltd | **accounts** | Asansol | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4472022822&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Enan Tech Private Limited | **Chartered Accountant** | Bengaluru | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5469979567&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Versatile.club | **Article Assistant – International Accounting, Tax &amp; Audit:** | Bengaluru | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7902232102&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | GSI | **Client Invoicing Coordinator** | Bengaluru | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1105881806&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Statutory Reporting Assistant** | Bengaluru | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2347023542&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Radian Generation | **Finance Associate I** | Chennai | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3609460813&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Xometry | **Accountant, Revenue** | Bengaluru | 🔀 Hybrid | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7482260170&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Mounee Consulting Services | **US Accounting Executive** | Noida | — | 22 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3036776947&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1531,37 +1476,99 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Weekday AI | **Accounts Receivable &amp; payable Specialist** | Delhi / Gurugram | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1355703980&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Mounee Consulting Services | **Semi-Qualified Internal Audit Executive** | Delhi | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5443905591&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | qlcindia | **Accounts Executive – Mumbai** | Mumbai | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1052689246&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| SolarEdge | **Accounts Payable** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8848976769&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
+<a name="readme-category-technical-support"></a>
+
+### Technical Support
+
+50 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Ensono | **Associate Applications Support Specialist** | Bengaluru | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1247198890&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TransPerfect | **Service Desk Analyst** | Pune | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4633655557&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mavenir | **Graduate Engineer, Operations** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6047525437&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| OneAdvanced | **Associate Support Engineer** | Bengaluru | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6254277036&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| OneAdvanced | **Support Engineer** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7212419673&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| NetApp | **Technical Support Engineer** | Bengaluru | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8378288058&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ConnectWise | **Software Support Specialist I-1** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9084151593&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Johnson Controls | **Technical Support Specialist** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1035339387&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ChargePoint | **Associate Technical Support Engineer** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2564314883&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| redhat | **Associate Technical Support Engineer** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3086177128&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| NCR Atleos | **Customer Engineer** | India | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4103943907&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Aparoksha Financial Services Pvt Ltd | **System Analyst** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4543378882&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| unisys | **NOC Engineer** | Hyderabad | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1085717000&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Keywords Studios | **Tech Support Engineer I** | Pune | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1734057303&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| NielsenIQ | **Associate Support Specialist** | Pune | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3850382616&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Medhavi | **Executive – IT Support** | Dhanbad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8115340923&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Syniverse | **Network Operations Center Analyst** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1542528060&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Syndigo | **Product Support Engineer 1** | Bengaluru | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2894279670&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Edwards Lifesciences | **Assoc Analyst, Business Systems, Salesforce** | Pune | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7899490515&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gartner, Inc. | **Specialist, Applications** | Gurugram | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8455583167&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| AVI-SPL | **Onsite Audio Visual Support Technician** | Bengaluru | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1007361786&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| JDA Software | **Support Engineer 1 - BY TMS/Blue Yonder Transportation Management** | Coimbatore | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1033555477&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| AVI-SPL | **Onsite Audio Visual Support Technician** | Bengaluru | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1090327878&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| techdome | **Technical Support Executive (US Pacific Time Shift)** | Hyderabad | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3832053469&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Anglo-Eastern Ship Management | **Vessel IT Service Associat** | Navi Mumbai | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7866923014&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Q2 | **Application Support Developer** | Bengaluru | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1036129540&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| AppsFlyer | **Associate Support Engineer** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1105146050&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Tekion | **Network Operation Engineer 1** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2334198571&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| FULL Creative | **Jr System Engineer** | Chennai | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3812086296&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| NielsenIQ | **Technical Support Specialist** | Pune | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6565500118&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Twilio | **Technical Support Engineer 2** | India | 🏠 Remote | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2082577065&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Astreya | **AV Technician II** | Hyderabad | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4221012927&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| JFrog | **Developer Support Engineer (EMEA Shift)** | Bengaluru | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6758025135&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| QAD, Inc. | **Support Engineer** | Pune | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7523198820&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ensono | **Associate Applications Support Specialist** | Hyderabad | 🔀 Hybrid | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6976115099&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Sapiens | **Analyst(Service Desk)** | Bengaluru | 🔀 Hybrid | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3822139524&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| AVI-SPL | **Technical Support Representative** | Mumbai Suburban | — | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5274625868&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| BitGo | **Technical Support Engineer - AMER** | India | 🏢 On-site | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9565656735&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Sabre | **Product Support Analyst I** | Bengaluru | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1078897589&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vendavo | **Technical Support Engineer II – Channel Data Management (CDM)** | Hyderabad | 🏠 Remote | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3185980059&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| HackerRank | **Technical Support &amp; Solutions Engineer** | India | 🔀 Hybrid | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3063305529&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Aeratechnology | **Associate Developer Support Engineer** | Pune | 🔀 Hybrid | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3844371517&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Care Infotech | **Desktop Sunspot Engineer** | Mumbai | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3393567905&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Zenius IT Services Pvt Ltd | **Network Engineer** | Hyderabad | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4017031076&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Care Infotech | **Desktop Suupot Enginer** | Hyderabad | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3895162584&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Pditechnologies | **Customer Support Analyst ( Night Shift )** | Chennai / Hyderabad +1 more | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4409329937&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Saviynt | **Technical Support Engineer -** | Bengaluru | 🔀 Hybrid | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4437905988&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **Application Support Engineer** | Bengaluru | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1619147717&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Kaseya | **Technical Support Engineer** | Bengaluru | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8443561927&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| JDA Software | **Support Engineer 2- Batch Monitoring - Airflow DAG Monitoring, Snowflake** | Coimbatore | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3618672622&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-quality-assurance-and-testing"></a>
 
 ### Quality Assurance and Testing
 
-44 listings · [Back to categories ↑](#browse-by-category)
+45 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| EquiLend | **Quality Engineer (Automation Testing)** | Bengaluru | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1109051561&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| QIMA | **Manufacturing Auditor** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2830494056&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Momentive | **Junior Chemist** | Chennai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3855907295&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Twin Health | **QA Engineer** | New Delhi | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7453772882&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| IFF | **Analyst II, READI** | Chennai | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7701323280&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Kapture CX | **Software Development Engineer in Test (SDET)** | Bengaluru | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8025963274&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vonage | **VoIP Test Engineer** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9616394779&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cimatron | **Quality Assurance Engineer** | Pune | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1054846141&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Citi | **Testing Analyst** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5791287569&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Perfect Digital Media Resources (P) Ltd. | **Technical editor-Books** | Chennai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7928527309&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Nvidia | **Software Test Developer - Robotics** | Pune | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1690154676&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Aviatrix | **MTS-Cloud Test** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2349087916&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| LexisNexis Risk | **Software Engineer II** | Chennai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2602334229&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Nvidia | **Software Verification Engineer** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2819697473&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Smiths Group | **Software Test Engineer** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3670993311&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Zensar Technologies Ltd | **QA - GPP Classic** | Pune / Hyderabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5146819005&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mindera | **Junior QA Engineer - Digital Commerce** | Bengaluru | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9156580532&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Nvidia | **Software Test Developer - Robotics** | Pune | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1690154676&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Aviatrix | **MTS-Cloud Test** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2349087916&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| LexisNexis Risk | **Software Engineer II** | Chennai | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2602334229&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Nvidia | **Software Verification Engineer** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2819697473&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Smiths Group | **Software Test Engineer** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3670993311&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mindera | **Junior QA Engineer - Digital Commerce** | Bengaluru | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9156580532&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | NETGEAR | **QA Automation Engineer** | Bengaluru | 🏠 Remote | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2739469321&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| First American (India) | **Quality Assurance Analyst** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5452620741&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Zocdoc | **SDET** | Pune | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6530830498&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Cummins Inc. | **Customer Quality Analyst** | Pune | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7635128420&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Toddle | **QA Engineer** | Bengaluru | 🏠 Remote | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9557262914&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Brudite Private Limited | **QA Analyst** | Jaipur | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2162382311&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | NatWest Group | **Quality Automation Specialist** | Chennai | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6697460373&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Amazon Dev Center India - Hyderabad | **Digital Content Associate, Amazon Music** | Hyderabad | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1076413136&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | PinSec.Ai | **QA Testing** | Chennai | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2002091182&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Quality Check Supervisor job in Bankura** | Bankura | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2110757824&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | FlexTrade | **Associate Software Development Engineer in Test** | Pune | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5938181107&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Telstra | **Quality Analyst** | Bengaluru | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1028100753&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Webito Infotech | **QA Analyst** | Ahmedabad | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1104830391&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Tyson Foods | **Quality Engineer I INT** | Bengaluru | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1197561301&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Infravision | **Quality Engineer** | India | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2265875050&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1573,7 +1580,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | ADCI MAA 15 SEZ | **Digital Content Associate - German, Amazon Music** | Chennai | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8164237511&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Metayb Private Limited | **QA Automation Engineer** | Chennai | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2269033428&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ADCI MAA 15 SEZ | **DSC Associate, Prime Video Sports** | Chennai | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5998972538&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| philips | **Software Test Engineer (T4)** | Bengaluru | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6038173585&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **L&amp;I – Data Management &amp; Power BI Specialist** | Bengaluru | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6274401768&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Webito Infotech | **Junior QA Analyst** | Ahmedabad | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9615223457&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | SonicWall | **Test Associate Engineer- Networking background is a must** | Pune | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6200734157&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1581,28 +1587,31 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Vitrina AI | **Software Tester (QA)** | India | 🏠 Remote | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1096941590&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Vertiv Group Corporation | **Project Quality Analyst** | Hyderabad | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8495457827&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Cummins Inc. | **Quality Administrator - Level II** | Pune | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1589893319&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cummins Inc. | **Customer Quality Specialist** | Navi Mumbai / Pune | 🏠 Remote | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1023958326&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Capco | **QA - ATP** | Bengaluru | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1945105374&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Cglia Solutions LLP | **Software Test Engineer** | Hyderabad | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1086263112&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Photon Group | **QA Engineer - Bangalore, India - JPMC** | India | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3167363084&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-production-and-manufacturing"></a>
 
 ### Production and Manufacturing
 
-42 listings · [Back to categories ↑](#browse-by-category)
+44 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Sika AG | **Production Supervisor** | Tarapur | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1120015218&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Technical Facility Executive** | Mumbai | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5759248971&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TAPI | **Operator** | Malanpur | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6688183186&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Sika AG | **Operator** | Tarapur | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7272198173&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jabil | **Manufacturing Engineer I** | Ranjangaon | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7376565005&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Production Associate (Moldables)** | Halol | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9964295802&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | TAPI | **Operator (Powder Processing)** | Gajraula | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3405583100&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Flex | **Technician - Machine programming** | Chennai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5719948419&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Picker** | Pune | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1157355211&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Production Associate** | Halol | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1164790790&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Caterpillar | **Maintenance Supervisor - ( 9PM - 6 AM) -Bilaspur** | Haryana | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1196617644&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Flex | **Associate Engineer, Component Engineering** | Coimbatore | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2222644083&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cushman &amp; Wakefield | **Technician** | Gurugram | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8593176780&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Picker** | Pune | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1157355211&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Production Associate** | Halol | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1164790790&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Caterpillar | **Maintenance Supervisor - ( 9PM - 6 AM) -Bilaspur** | Haryana | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1196617644&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Flex | **Associate Engineer, Component Engineering** | Coimbatore | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2222644083&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cushman &amp; Wakefield | **Technician** | Gurugram | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8593176780&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Caterpillar | **Printing Operator** | Gandhinagar | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2222365078&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jabil | **Manufacturing Engineer II** | Ranjangaon | — | 6 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7205853763&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **productions operator / Trainee job in Automobile Industry.** | Kulti | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3535514088&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Mining Supervisor .** | Murshidabad | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7613742942&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Mining Supervisor.** | Birbhum | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8452685311&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1612,7 +1621,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Production specialist-Operator Bushings** | Halol | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1941605500&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Production specialist-Operator Bushings** | Halol | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5240791292&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Production Specialist - Operator Bushings** | Halol | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6796654687&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jabil | **Failurer Analysis Engineer** | Ranjangaon | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1129615784&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Vecmocon Technologies | **PCB Assembly Engineer** | Noida | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1324741436&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Sika AG | **Production Supervisor** | Kharagpur | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4458604224&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Jones Lang LaSalle (JLL) | **Technical Executive** | Gurugram | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5182775480&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1634,22 +1642,22 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Bosch Group | **IN\_RBIN\_Sr Engineer\_Front Line Manager\_Manufacturing\_NaP/MFN2** | Nashik | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3570957946&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Cummins Inc. | **Production Associate - Level II** | Pune | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5431268556&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Avery Dennison | **Associate Manager - HTL Production** | Bengaluru | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1323179324&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| saladdays | **Kitchen Associate** | Noida | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1195951525&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Rockwell Automation | **Machine Operator/Assembler/Powder Coater/Welder** | Tamil Nadu | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5657226702&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-security-it-physical"></a>
 
 ### Security (IT/Physical)
 
-42 listings · [Back to categories ↑](#browse-by-category)
+44 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Hexaware | **Security Track Specialist** | India | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4227827458&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WNS Global Services | **CB\_ Splunk Security Monitoring - InfoSec\_REF118198Q\_2026303056** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5051107916&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Brainwonders | **Female Security Guard** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1028882076&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ivanti | **Software Engineer - C++, Linux, Python, Network Security** | India | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1097319549&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Zscaler | **Threat Researcher** | Bengaluru | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1154811234&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Gruve | **SOC Analyst l** | Pune | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6765866999&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Chubb | **Email Security Engineer** | Telangana | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2918930517&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cognizant | **Analyst - Third Party Security Risk Management** | Bengaluru | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9199937771&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Verisk Analytics | **Security Engineer #2** | Hyderabad | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1002747198&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cognizant | **Intelligence Analyst** | Chennai | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4125063484&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cognizant | **Analyst - Third Party Security Risk Management** | Bengaluru | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9199937771&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Security Guard Job** | Kulti | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3681877738&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Halma India | **Security Support Analyst** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4789092623&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Job Resource Point | **Security Guard in Muchipara.** | Murshidabad | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1113936417&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1688,117 +1696,27 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Experian | **Security Vulnerability Analyst** | Hyderabad | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2423299931&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Aanet Talent Global Solutions | **Presales - Kaspersky** | Delhi | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4867971974&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
-<a name="readme-category-healthcare-non-clinical"></a>
-
-### Healthcare - Non-Clinical
-
-41 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Harris | **Payment Associate** | Mumbai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2317890241&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Health Survey jobs.** | Puruliya | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3183467932&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Health Survey jobs.** | Murshidabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4024895635&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **IPDRG Medical Coder** | Hyderabad / Chennai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4097604475&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Alcon | **Associate I, Patient Safety &amp; Experience (non-MD)** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5814121040&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Zocdoc | **Provider Data Operations Associate** | Pune | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6588599486&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Health Survey jobs.** | Jhargram | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7144552237&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Health Survey jobs.** | Birbhum | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7902027467&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ClinChoice | **Scientist, Medical Review Physician Safety** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9171685872&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Health Survey jobs** | Dhanbad | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2668489666&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Health Survey jobs** | Puruliya | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6853494806&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Health Survey Job** | Kulti | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8707204678&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Health Survey jobs in Asansol.** | Asansol | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1991956625&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Social Protection Officer** | Hoshiarpur | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4855482219&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Housekeeper** | Dehradun | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1054757970&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Commure | **Ortho AR Specialist (India)** | Gurugram | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3864155875&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Health Survey Job in Bankura** | Bankura | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7854612189&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Commure | **SUDs AR Specialist (India)** | Gurugram | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9690617863&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Health Educator** | Alwar | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4571253850&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| GHX | **Document Intelligence Analyst I** | Hyderabad | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6440538293&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| 2070Health | **Urgent Vacancy for Billing Executive** | Mumbai | — | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2423595028&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| SPT Labtech | **Field Application Scientist** | Faridabad | 🏠 Remote | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5520964079&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Housekeeper** | Mandi | 🏢 On-site | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5978901885&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| AbbVie | **MEDICAL SCIENCE LIAISON, ONCOLOGY** | Delhi | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1690644929&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cognizant | **SPE-Claims HC** | Coimbatore | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2234364469&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Health &amp; Nutrition Expert** | Ranchi | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3410130324&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cognizant | **SPE-Claims HC** | Kochi | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5984337130&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Clinogenesis Research Institute | **Clinical Research Associate - Freshers Only** | India | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7421022987&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cognizant | **SPE-Claims HC** | Coimbatore | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7442707474&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Clinogenesis Research Institute | **Associate Pharmacovigilance - Freshers** | India | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9760315349&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Commure | **Accounts Receivable Specialist (India)** | Gurugram | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1114525392&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Loop | **Dedicated Claims Specialist** | Bengaluru / Pune +1 more | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1114648449&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Smiths Group | **HSE Officer** | Pune | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5868798166&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Ward Assistant** | Ranchi | 🏢 On-site | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5741503284&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Dozee | **Associate- Customer Success** | Gurugram | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1023812902&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Dozee | **Associate- Customer Success** | Delhi | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6001125773&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Housekeeper** | Hoshiarpur | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8711512367&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Dozee | **Associate- Customer Success** | Kolkata | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9408130860&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Bristol Myers Squibb | **Medical Science Liaison - Cardiovascular** | India | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7849876205&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ISS Group Holdings Limited | **India - Executive HSSE** | Mumbai | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8385804862&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Ward Assistant** | Mandi | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5674033517&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
-<a name="readme-category-healthcare-clinical"></a>
-
-### Healthcare - Clinical
-
-39 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Weekday AI | **Transplant Coordinator** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7190128246&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Pfizer | **Associate, Associate Data Manager, Clinical Data Sciences** | Chennai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7516288969&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Abbott | **Regional Medical Advisor - GenNext - Mumbai** | Mumbai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7873664489&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Consultant Medical Oncologist** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9061216621&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Consultant Cardiologist** | Guntur | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1048256430&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Consultant Endocrinologist** | Kochi | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1100678050&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Medical Officer** | Guwahati | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1329942766&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Home Care Nurse** | Hyderabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5072986905&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Nurse** | Guwahati | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6150552121&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Ophthalmologist** | Kannur / Keevallur +1 more | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7947844453&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Medical Officer** | Guwahati | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8401079887&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Bristol Myers Squibb | **Medical Science Liaison – Haematology &amp; Oncology (field based in Mumbai)** | India | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8750398827&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Consultant Gynecologist** | Hyderabad | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4133257149&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Bristol Myers Squibb | **Medical Science Liaison – Haematology &amp; Oncology (field based in Kolkata)** | India | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8733461633&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Nurse** | Guwahati | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1019342772&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Medical Officer** | Lucknow | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5640824193&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Medical Officer** | Lucknow | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9525141055&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Medical Officer** | Hoshiarpur | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6742544271&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Medical Officer** | Ranchi | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2666879733&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Eka Care | **Imaging Annotator** | Bengaluru | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1679005637&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Medical Officer** | Guwahati | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4296952450&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Aanet Talent Global Solutions | **Consultant Pathologist** | Bhilwara | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4528886008&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Medical Officer** | Alwar | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5378674017&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| 2070Health | **Oncology Nurse** | Mumbai | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7883390998&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Eka Care | **Medical Reviewer** | Bengaluru | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7985363117&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Eka Care | **Medical Document Annotator** | Bengaluru | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9559617919&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Devdort | **Interventional Cardiologist** | Ahmedabad | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1779380706&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Devdort | **Orthopedic Surgeon** | Ahmedabad / Mahesana | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1814732292&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Devdort | **MD Anaesthesia** | Ahmedabad / Palanpur +1 more | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2073592338&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Devdort | **Consultant Neurosurgeon** | Ahmedabad / Patan | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3081149711&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Medical Officer** | Mandi | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1034335732&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Dialysis Nurse** | Mandi | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1608919957&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Medical Officer** | Hoshiarpur | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7973599762&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Devdort | **CTVS Surgeon** | Vadodara | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3307395404&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Dialysis Technician** | Mandi | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9444918178&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Nurse** | Delhi / New Delhi | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1038722838&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Revenue Optimization | **Associate** | Mumbai / Navi Mumbai | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4327371824&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Devdort | **Cardiac Anesthesia** | Ahmedabad | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7327548885&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Medical Officer** | Dehradun | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2294048702&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
 <a name="readme-category-education-and-training"></a>
 
 ### Education and Training
 
-38 listings · [Back to categories ↑](#browse-by-category)
+43 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| THF | **Project Coordinator** | Guwahati | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1148513257&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Leadership For Skilled Education Foundation | **Teacher- FLN Lab** | Pune | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1213898300&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Teacher - Computer** | Alwar | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4063827393&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Consultant - Tutor** | Alwar | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4920911958&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WNS Global Services | **Assistant Manager - Process Training ( Capital Markets/Derivatives/Investment Banking/ Reconciliation ) - Chennai** | Chennai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6349633859&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Rostrum Education | **College Essay Specialist (SOPs &amp; Admissions Essays)** | Delhi | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7409443959&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cyboard School | **Event Incharge** | Gurugram / Noida +1 more | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7530488184&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Clarivate | **Associate Metadata Librarian - MARC** | Chennai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1045222123&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cyboard School | **Art and Craft Teacher** | India | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2951222560&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Concentrix | **Communications Trainer II** | Pune | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3811297715&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Pulse Labs AI, Inc. | **Korea Research Program Coordinator (Korean-speaking)** | India | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8767251837&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Consultant - Tutor** | Bhinga / Lucknow | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9434861278&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| NielsenIQ | **Digital Content &amp; Learning Technology Specialist** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6552216968&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cyboard School | **Art and Craft Teacher** | India | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2951222560&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Concentrix | **Communications Trainer II** | Pune | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3811297715&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Pulse Labs AI, Inc. | **Korea Research Program Coordinator (Korean-speaking)** | India | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8767251837&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Consultant - Tutor** | Bhinga / Lucknow | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9434861278&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Infasta | **Looking for Admission/ Student Counsellor** | Hyderabad | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4133639792&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Playto Labs | **Robotics Engineer Freshers** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6667870413&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | JoVE | **Business Content Creator** | India / Delhi +4 more | 🏠 Remote | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7697780935&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1829,9 +1747,100 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | jk | **Aptitude Trainner** | Coimbatore | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7446500209&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Infopro Learning | **Training Moderator/Coordinator \| Onsite - Noida, India \| Open to India-based candidates only** | Noida | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1025747252&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | iTeach | **Primary Teacher - Dance** | Mumbai | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2354043895&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cognite | **Academy Engineer - (Data Scientist- Training)** | Bengaluru | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7214687552&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| iTeach | **Partnerships and Outreach Associate** | Mumbai | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2798163684&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| THF | **Centre Coordinator** | Gurugram | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3764861980&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
+<a name="readme-category-healthcare-non-clinical"></a>
+
+### Healthcare - Non-Clinical
+
+43 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Premier Research | **Site Solutions Executive (Hyderabad)** | India | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3764359565&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| cpsi | **AR Analyst (Voice - Hospital Billing)** | Chennai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4590380213&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Premier Research | **Site Solutions Executive (Nagpur)** | India | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5902400696&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Dozee | **Associate- Customer Success** | Kannur | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1081692013&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Innovaccer Analytics | **4939-Data Ops Engineer-I** | Noida | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4631654762&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **US Healthcare Medical Billing AR Caller and AR Analyst** | Tamil Nadu / Madurai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6098479184&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Harris | **Payment Associate** | Mumbai | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2317890241&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Health Survey jobs.** | Puruliya | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3183467932&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Health Survey jobs.** | Murshidabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4024895635&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Zocdoc | **Provider Data Operations Associate** | Pune | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6588599486&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Health Survey jobs.** | Jhargram | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7144552237&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Health Survey jobs.** | Birbhum | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7902027467&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ClinChoice | **Scientist, Medical Review Physician Safety** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9171685872&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Health Survey jobs** | Dhanbad | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2668489666&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Health Survey jobs** | Puruliya | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6853494806&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Health Survey Job** | Kulti | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8707204678&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Health Survey jobs in Asansol.** | Asansol | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1991956625&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Social Protection Officer** | Hoshiarpur | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4855482219&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Commure | **Ortho AR Specialist (India)** | Gurugram | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3864155875&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Health Survey Job in Bankura** | Bankura | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7854612189&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Commure | **SUDs AR Specialist (India)** | Gurugram | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9690617863&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Health Educator** | Alwar | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4571253850&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| GHX | **Document Intelligence Analyst I** | Hyderabad | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6440538293&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| 2070Health | **Urgent Vacancy for Billing Executive** | Mumbai | — | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2423595028&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| SPT Labtech | **Field Application Scientist** | Faridabad | 🏠 Remote | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5520964079&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Housekeeper** | Mandi | 🏢 On-site | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5978901885&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| AbbVie | **MEDICAL SCIENCE LIAISON, ONCOLOGY** | Delhi | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1690644929&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cognizant | **SPE-Claims HC** | Coimbatore | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2234364469&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Health &amp; Nutrition Expert** | Ranchi | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3410130324&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cognizant | **SPE-Claims HC** | Kochi | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5984337130&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Clinogenesis Research Institute | **Clinical Research Associate - Freshers Only** | India | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7421022987&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cognizant | **SPE-Claims HC** | Coimbatore | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7442707474&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Clinogenesis Research Institute | **Associate Pharmacovigilance - Freshers** | India | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9760315349&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Commure | **Accounts Receivable Specialist (India)** | Gurugram | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1114525392&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Loop | **Dedicated Claims Specialist** | Bengaluru / Pune +1 more | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1114648449&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Smiths Group | **HSE Officer** | Pune | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5868798166&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Ward Assistant** | Ranchi | 🏢 On-site | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5741503284&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Dozee | **Associate- Customer Success** | Gurugram | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1023812902&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Dozee | **Associate- Customer Success** | Delhi | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6001125773&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Housekeeper** | Hoshiarpur | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8711512367&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Dozee | **Associate- Customer Success** | Kolkata | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9408130860&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Bristol Myers Squibb | **Medical Science Liaison - Cardiovascular** | India | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7849876205&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ISS Group Holdings Limited | **India - Executive HSSE** | Mumbai | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8385804862&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
+<a name="readme-category-healthcare-clinical"></a>
+
+### Healthcare - Clinical
+
+33 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| THF | **Medical Officer** | Alwar | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6612995128&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **Consultant - Obstetrics Gynecology** | Vijayawada | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5292818030&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **Transplant Coordinator** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7190128246&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Abbott | **Regional Medical Advisor - GenNext - Mumbai** | Mumbai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7873664489&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **Medical Gastroenterology** | Gujarat / Kochi +4 more | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8259770544&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **Consultant Medical Oncologist** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9061216621&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Medical Officer** | Guwahati | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1329942766&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Nurse** | Guwahati | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6150552121&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Medical Officer** | Guwahati | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8401079887&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Bristol Myers Squibb | **Medical Science Liaison – Haematology &amp; Oncology (field based in Mumbai)** | India | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8750398827&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Bristol Myers Squibb | **Medical Science Liaison – Haematology &amp; Oncology (field based in Kolkata)** | India | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8733461633&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Nurse** | Guwahati | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1019342772&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Medical Officer** | Lucknow | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5640824193&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Medical Officer** | Lucknow | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9525141055&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Medical Officer** | Hoshiarpur | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6742544271&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Eka Care | **Imaging Annotator** | Bengaluru | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1679005637&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Medical Officer** | Guwahati | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4296952450&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Aanet Talent Global Solutions | **Consultant Pathologist** | Bhilwara | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4528886008&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Medical Officer** | Alwar | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5378674017&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| 2070Health | **Oncology Nurse** | Mumbai | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7883390998&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Eka Care | **Medical Reviewer** | Bengaluru | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7985363117&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Eka Care | **Medical Document Annotator** | Bengaluru | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9559617919&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Devdort | **Interventional Cardiologist** | Ahmedabad | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1779380706&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Devdort | **Orthopedic Surgeon** | Ahmedabad / Mahesana | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1814732292&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Devdort | **MD Anaesthesia** | Ahmedabad / Palanpur +1 more | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2073592338&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Devdort | **Consultant Neurosurgeon** | Ahmedabad / Patan | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3081149711&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Medical Officer** | Mandi | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1034335732&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Dialysis Nurse** | Mandi | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1608919957&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Medical Officer** | Hoshiarpur | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7973599762&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Devdort | **CTVS Surgeon** | Vadodara | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3307395404&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Dialysis Technician** | Mandi | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9444918178&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| THF | **Nurse** | Delhi / New Delhi | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1038722838&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Revenue Optimization | **Associate** | Mumbai / Navi Mumbai | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4327371824&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-legal-risk-and-compliance"></a>
 
@@ -1841,18 +1850,20 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| RSM | **Associate 2, Personal Independence** | Hyderabad | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2019267071&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Analyst, Compliance &amp; Risk Management** | Gurugram | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3189686709&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **Legal Operations Processor** | Hyderabad | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6117498047&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Analyst- Compliance &amp; Risk Management** | Gurugram | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6481044472&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | lseg | **Research Analyst, KYC Operations** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9641608300&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Razorpay Software Private Limited | **Executive, Group Compliance** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1445703581&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| TriNet USA, Inc. | **Legal Operations Specialist** | Hyderabad | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4126932992&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| solenis | **Global Classification Specialist II** | Hyderabad | 🔀 Hybrid | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5568476807&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Razorpay Software Private Limited | **Executive, Group Compliance** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1445703581&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TriNet USA, Inc. | **Legal Operations Specialist** | Hyderabad | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4126932992&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| solenis | **Global Classification Specialist II** | Hyderabad | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5568476807&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Weekday AI | **Investment Funds Attorney** | India | 🏠 Remote | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1103626192&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Marmon Holdings | **Legal Operations Specialist** | Karnataka | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1585901178&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Company Secretary** | Surat | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1705424013&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | BP International | **Licensing Advisor** | Pune | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4978444830&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | E2M Solutions | **Company Secretary** | Ahmedabad | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6750752415&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | TerraPay | **Associate - Transaction Monitoring** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1037680762&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Unitedlex India Pvt. Ltd. | **Associate** | Gurugram | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2080948223&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| mlp | **Compliance Analyst (Vendor Management - AI)** | Bengaluru | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3455732144&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ADCI HYD 16 SEZ | **Investigation SME, Flex Investigations and Offboarding** | Hyderabad | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4675074299&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | WNS Global Services | **Associate - Operations** | Mumbai | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5687754769&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Weekday AI | **Funds Attorney** | India | 🏠 Remote | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2871083981&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1869,64 +1880,23 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | AML RightSource | **12th Dec&#39;26 \|\| Walk-in Drive - Financial Crime Analyst (Noida)** | Noida | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2004535712&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Yext | **IT Audit Analyst** | Hyderabad | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1277718402&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Tap Invest | **Compliance &amp; Legal Executive â Wealth** | Bengaluru | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1638650337&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Citi | **KYC Operations Analyst** | Pune | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5554084254&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Guidepoint | **GRC Analyst** | Mumbai / Pune | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1076744066&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Waystone | **AI Governance &amp; Risk Analyst – Enterprise Resilience** | Mumbai | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4150757652&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| OpenFX | **Commercial Council-India** | Bengaluru | 🏢 On-site | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5645594252&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
-<a name="readme-category-other-general"></a>
-
-### Other / General
-
-31 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| UPS | **Service Associate I** | Ahmedabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6760068772&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| WTW | **Pension Admin - Associate** | Thane / Mumbai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1098665652&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Woodstock School | **Residential Primary Dorm Parent (Male)** | Mussoorie | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2950724800&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Herbalife | **Officer, MBPC - India** | Bhubaneswar | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4305727625&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mindrift | **Record Videos at Home with Your iPhone - Get $70** | India / Mumbai +4 more | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7991156688&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Installed Base Engineer** | Chennai | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8780186152&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| HERE Technologies | **Trainee** | Mumbai | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1080947801&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mounee Consulting Services | **Tender Analyst- Solar** | Noida | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7122281140&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Herbalife | **Officer, MBPC - India** | Delhi | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8275922026&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| M&amp;G Global Services | **Insurance Associate** | Mumbai | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5063433367&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Diesel Measurement Supervisors for immediate joining.** | Bankura | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7443917966&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Service Engineer - Hitachi High-Tech India Pvt. Ltd.** | Bengaluru | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3012461820&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Blackbaud | **Customer Support, Associate B** | Hyderabad | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5662340343&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Herbalife | **Officer, Events - India** | Bengaluru | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1696453123&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Job Resource Point | **Loan Recovery job.** | Puruliya | 🏢 On-site | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3819853271&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| WNS Global Services | **Associate - Operations** | Gurugram | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1047210224&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vashi Integrated Solutions Limited | **Associate** | Gurugram | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2044106125&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mindrift | **Record Videos at Home with Your iPhone - Get $70** | Pune / Kolkata +4 more | 🏠 Remote | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2459572862&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vacancy4all | **BILINGUAL LANGUAGE INTERPRETER** | India | 🏠 Remote | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7814029527&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mindrift | **Earn $70 Recording Videos at Home for AI** | Pune / Kolkata +4 more | 🏠 Remote | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9020766118&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mindrift | **Earn $70 Recording Videos at Home for AI** | India / Mumbai +4 more | 🏠 Remote | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9882785886&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| fedex | **Customer Financial Services Specialist - Associate** | India / Hyderabad | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3107249029&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mindrift | **Record Videos at Home for AI - $70 One-Time Task** | Pune / Kolkata +4 more | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6840370976&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mindrift | **iPhone Video Data Collection - Paid Task ($70)** | India / Mumbai +4 more | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7865108126&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mindrift | **iPhone Video Data Collection - Paid Task ($70)** | Pune / Kolkata +4 more | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9128465974&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Equifax | **Trainee Data Scientist** | Mumbai | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9343331596&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Mindrift | **Record Videos at Home for AI - $70 One-Time Task** | India / Mumbai +4 more | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9368278738&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| WM Logistics India Private Ltd | **India Junior Analyst, Process** | Indore | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1044457254&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Meesho | **Assistant Program Manager - Community (Kirana Club)** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5876817446&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Vertiv Group Corporation | **Associate Engineer II -Field Service** | Mumbai | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3889203394&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| BARE International | **Mystery Evaluators (Gig / project-based work) - Freelance work - Multiple Opportunities Available PAN India** | India | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4282952959&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-project-and-program-management"></a>
 
 ### Project and Program Management
 
-31 listings · [Back to categories ↑](#browse-by-category)
+32 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| The Missing Link | **Project Administrator** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8167445940&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Ensono | **Associate Service Delivery Manager** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5529399461&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Documentation Specialist - HVDC** | Chennai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7941261574&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Documentation Specialist - HVDC** | Chennai | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9982194619&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Professional, Engineering Services** | Mumbai | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2062135716&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Speedcast | **Project Administrator** | India | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8339289320&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Professional, Engineering Services** | Mumbai | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2062135716&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Speedcast | **Project Administrator** | India | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8339289320&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Airbus India Private Limited | **PM Business Data Analyst - Single Aisle Programme** | Bengaluru | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1000810224&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Calderys Group | **Assistant PAS Engineer** | Nagpur | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1675217883&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | DXC Technology | **Analyst II Software Engineering** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4772444673&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1954,6 +1924,43 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Cummins Inc. | **Project Coordinator - Marketing** | Hyderabad | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7779913641&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | calyx | **Associate Imaging Research Specialist (Imaging education mandatory)** | Hyderabad | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3029443067&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
+<a name="readme-category-other-general"></a>
+
+### Other / General
+
+28 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| WTW | **Pension Admin - Associate** | Thane / Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1098665652&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Sika AG | **Management Trainee- Target Market Management** | Navi Mumbai | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7069772083&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| UPS | **Service Associate I** | Ahmedabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6760068772&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Woodstock School | **Residential Primary Dorm Parent (Male)** | Mussoorie | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2950724800&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Herbalife | **Officer, MBPC - India** | Bhubaneswar | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4305727625&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mindrift | **Record Videos at Home with Your iPhone - Get $70** | India / Mumbai +4 more | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7991156688&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| HERE Technologies | **Trainee** | Mumbai | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1080947801&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mounee Consulting Services | **Tender Analyst- Solar** | Noida | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7122281140&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Herbalife | **Officer, MBPC - India** | Delhi | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8275922026&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| M&amp;G Global Services | **Insurance Associate** | Mumbai | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5063433367&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Diesel Measurement Supervisors for immediate joining.** | Bankura | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7443917966&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED | **Service Engineer - Hitachi High-Tech India Pvt. Ltd.** | Bengaluru | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3012461820&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Blackbaud | **Customer Support, Associate B** | Hyderabad | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5662340343&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Herbalife | **Officer, Events - India** | Bengaluru | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1696453123&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Job Resource Point | **Loan Recovery job.** | Puruliya | 🏢 On-site | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3819853271&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WNS Global Services | **Associate - Operations** | Gurugram | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1047210224&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vashi Integrated Solutions Limited | **Associate** | Gurugram | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2044106125&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mindrift | **Record Videos at Home with Your iPhone - Get $70** | Pune / Kolkata +4 more | 🏠 Remote | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2459572862&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Vacancy4all | **BILINGUAL LANGUAGE INTERPRETER** | India | 🏠 Remote | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7814029527&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mindrift | **Earn $70 Recording Videos at Home for AI** | Pune / Kolkata +4 more | 🏠 Remote | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9020766118&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mindrift | **Earn $70 Recording Videos at Home for AI** | India / Mumbai +4 more | 🏠 Remote | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9882785886&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| fedex | **Customer Financial Services Specialist - Associate** | India / Hyderabad | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3107249029&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mindrift | **Record Videos at Home for AI - $70 One-Time Task** | Pune / Kolkata +4 more | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6840370976&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mindrift | **iPhone Video Data Collection - Paid Task ($70)** | India / Mumbai +4 more | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7865108126&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mindrift | **iPhone Video Data Collection - Paid Task ($70)** | Pune / Kolkata +4 more | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9128465974&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Equifax | **Trainee Data Scientist** | Mumbai | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9343331596&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Mindrift | **Record Videos at Home for AI - $70 One-Time Task** | India / Mumbai +4 more | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9368278738&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WM Logistics India Private Ltd | **India Junior Analyst, Process** | Indore | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1044457254&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
 <a name="readme-category-content-and-copywriting"></a>
 
 ### Content and Copywriting
@@ -1962,11 +1969,13 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Volga Partners | **Tamil &amp; English (INDIA) - Cultural Prompt Editor \| Freelance, Remote** | India | 🏠 Remote | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1100786828&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| JoVE | **Science Writer** | India | 🏠 Remote | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1470099129&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TechOrCoffee | **Content Writer** | Bengaluru | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1118825743&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Guidepoint | **Associate Digital Copy Editor** | Mumbai | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4349302053&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Gartner, Inc. | **Communications Specialist (2+ years in Writing &amp; Editing)** | Gurugram | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4512522384&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Thomson Reuters | **Polling Correspondent** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1009559580&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Content Strategist** | Hyderabad | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1104358660&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Weekday AI | **Content Writer** | Pune | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7138529052&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Thomson Reuters | **Polling Correspondent** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1009559580&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Weekday AI | **Content Writer** | Pune | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7138529052&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Paytm | **Content - Telco (Business Development)** | Noida | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3731476980&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Cyboard School | **Content Writer** | Gurugram | 🏢 On-site | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8709997248&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | SkillsecureX | **Content Creator** | India | 🏠 Remote | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4764258457&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -1986,21 +1995,18 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Xometry | **Technical Content Associate** | Bengaluru | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2706076832&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Lokal App | **Video Editor - TTMK (Eaze)** | Ka | 🏠 Remote | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9116326672&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Alteryx, Inc. | **Technical Writer** | Bengaluru | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3545524326&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Keywords Studios | **Audio Description Script Writer - Hindi** | Bengaluru / Mumbai +2 more | 🏠 Remote | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2525970204&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| LambdaTest | **Growth Executive** | Noida | 🔀 Hybrid | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4267365362&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-consulting"></a>
 
 ### Consulting
 
-24 listings · [Back to categories ↑](#browse-by-category)
+23 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Wells Fargo | **Business Execution Consultant** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2560347682&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| OneTrust | **Technical Implementation Consultant** | Bengaluru | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2669146188&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Business Execution Consultant** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5111979005&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ERPA | **Workday Integration Consultant - WAC - India** | India | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5952973483&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| OneTrust | **Technical Implementation Consultant** | Bengaluru | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2669146188&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **Business Execution Consultant** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5111979005&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ERPA | **Workday Integration Consultant - WAC - India** | India | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5952973483&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Arcadis | **Consultant - Data Management** | Bengaluru | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6471965598&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Wells Fargo | **Business Execution Consultant** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1039047701&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Wells Fargo | **Business Execution Consultant** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1109074228&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -2030,12 +2036,12 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Cred | **lending partnerships** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1027997050&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Arcadis | **Proposal Coordinator** | Gurugram | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1140870992&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| S&amp;P Global | **Business Analyst II - Salesforce** | Hyderabad | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2831404021&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Monks | **Pre Sales Consultant** | Gurugram | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5053711129&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Enzigma | **Business Analyst / Solution Architect** | Pune | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3078994334&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Business Execution Consultant** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5796985600&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| The Job Portal | **Junior AI &amp; Automation Specialist** | India | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1112014693&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| The Job Portal | **Junior AI &amp; Automation Specialist** | India | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1112014693&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | vtech | **Proposal Writer &amp; Capture - SLED** | Ahmedabad / Gujarat +2 more | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8347120268&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Akamai | **Associate Business Systems Analyst - Finance systems** | Bengaluru | 🏠 Remote | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9172727534&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Swiggy | **Assistant manager - Business Development** | Maharashtra | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1039378556&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Wells Fargo | **Business Execution Consultant** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1150538801&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Wells Fargo | **Business Execution Consultant** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8315324304&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -2059,7 +2065,9 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Weekday AI | **Furniture Designer** | Goa Velha | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4955790929&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Kuku FM | **AI Video Editor** | India | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6764313078&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Integra Magna | **Brand Designer** | India | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7641603553&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Heads Up For Tails | **Junior Designer - Singapore** | Gurugram | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2778508210&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ihl | **UI/UX Designer : WFO \| Chennai** | Chennai | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5785752908&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Smartsheet | **Product Designer I** | Bengaluru | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8416891175&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -2077,25 +2085,24 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Bondscanner | **Junior Graphic Designer** | Bengaluru | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1903266614&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Team Pumpkin | **Junior Graphic Designer** | Bengaluru | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1547566226&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | OPSWAT | **Graphic Designer** | Bengaluru | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7445400070&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ADCI - Tamil Nadu - A83 | **Visual Design Associate, Prime Video - GSS, GSS - Design Production** | Chennai | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8162647122&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Razorpay Software Private Limited | **Communication Designer** | Bengaluru | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8423820623&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-product-management"></a>
 
 ### Product Management
 
-20 listings · [Back to categories ↑](#browse-by-category)
+19 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Fiserv | **Advisor, Product Management** | Chennai | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5440286935&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Content Design Associate** | Hyderabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2072718928&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Data Product Management Consultant** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3620217140&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Kimberly-Clark | **Product Lifecycle Trainee** | Pune | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1062098875&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Caterpillar Inc. | **Service Information Specialist** | Chennai | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1489399080&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Masters India Private Limited | **Associate Product Manager /Product Manager - GST &amp; Compliance \|\| Masters India \|\| Noida (WFO)** | Noida | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5029263909&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| FactSet | **Associate Product Manager – AI Foundry Data Mesh &amp; Partner Integrations** | Hyderabad | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9183789836&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **Content Design Associate** | Hyderabad | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2072718928&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **Data Product Management Consultant** | Bengaluru | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3620217140&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Caterpillar Inc. | **Product Service Specialist** | Chennai | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1133484396&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Precision AQ | **MLR Submission Support Associate I** | India | 🏠 Remote | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1147872189&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Precision Medicine Group | **MLR Submission Support Associate I** | India | 🏠 Remote | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1787938989&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Data Product Management Consultant** | Bengaluru | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2734251769&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Data Product Management Consultant** | Bengaluru | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3757578236&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Karya | **Associate Product Manager, Learn** | Bengaluru | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1119354885&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Intrepo | **Associate Product Manager** | India | 🏠 Remote | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3986980739&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Karya | **Associate Product Manager** | Bengaluru | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5972071463&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -2106,47 +2113,17 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Glomopay | **Associate Product Manager / Product Manager** | Bengaluru | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7374353898&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Gophygitalwork | **Business Analyst** | Mumbai | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4201182068&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Dayal Infosystems | **Associate Product Analyst** | Meerut | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1071622302&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Meesho | **Assistant Program Manager - Catalog (Kirana Club)** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9369638824&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Allegis Global Solutions | **Product Owner II (EMEA Shift)- Technology Solutions - SIO, Bengaluru** | Bengaluru | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1018143215&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
-<a name="readme-category-real-estate"></a>
-
-### Real Estate
-
-20 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Jones Lang LaSalle (JLL) | **workplace ambassador** | Hyderabad | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2344595884&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Soft Services Executive** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3783626885&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Assistant Manager, Office Leasing Advisory** | Gurugram | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4203569173&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Facility Executive- Soft Services** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3631450807&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Occupancy Planner** | Gurugram | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6683743995&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Associate, Lease Admin** | Gurugram | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6700981247&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **WEE** | Mumbai | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8450223072&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Safety Officer** | Ahmedabad | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4735706762&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Workspace Experience Enabler** | Hyderabad | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6747790102&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Wells Fargo | **Commercial Real Estate Portfolio Associate** | Hyderabad | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7149404455&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Workplace Experience Enabler** | Bengaluru | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9646437277&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Facility Coordinator Tech** | Noida | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4183948032&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ASSPL - Karnataka - B56 | **Executive- Licenses &amp; Permits, Real Estate** | Bengaluru | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4891000576&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Customer Relationship Executive (CRE)** | Bengaluru | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5284810036&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Sustainability Analyst, Sustainable Operations** | Gurugram | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7649037669&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Cushman &amp; Wakefield | **Junior Site Executive** | Chennai | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3059338047&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Devdort | **Store Keeper** | Ahmedabad / Bengaluru +1 more | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8499455036&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Technical services Coordinator** | Bengaluru | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1149107119&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ASSPL - Maharashtra | **RE Contract Administrator, Real Estate Contract Management** | Mumbai | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2891818521&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| JUSTO | **Executive - Front Office** | Pune | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4466662949&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-art-and-creative"></a>
 
 ### Art and Creative
 
-18 listings · [Back to categories ↑](#browse-by-category)
+17 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Saadaa | **Video Editor** | Jaipur | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9486391452&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Ethereal Labs | **AI Video Editor** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2131553793&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Saadaa | **Video Editor** | Jaipur | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9486391452&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Weekday AI | **3D Lighting Artist** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1968985492&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | DHL Global Forwarding Freight Shared Services (India) LLP | **Graphic Designer** | Mumbai | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3697319232&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | SIHAMCO | **Graphic Designer (Junior) - AI** | Pune | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1093165006&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -2162,8 +2139,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | lnw | **Technical Artist** | Bengaluru | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6080118890&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Moshi Moshi | **Video Editor** | Bengaluru | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4497897145&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | The Future University | **Youtube Presenter** | Ajitgarh | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4590173570&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Primetrace Technologies | **Labs- Video Editor** | Bengaluru | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6886359227&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Fresh Prints | **Production Artist - Branded Merchandise &amp; Apparel** | Hyderabad | 🏠 Remote | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8003896908&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-engineering-general"></a>
 
@@ -2173,6 +2148,7 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Caterpillar Inc. | **Design Engineer** | Aurangabad | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1047440320&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | pvinsight | **Junior/Entry-Level Engineer** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1131874524&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Arcadis | **Graduate Mechanical Engineer** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6134857995&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Marmon Holdings | **Design Engineer - Change management** | Karnataka | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7336828018&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -2189,20 +2165,43 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Volga Partners | **AI Evaluators, T2 \| Manufacturing SME \| Engineers, Inventory Clerks, Supervisors** | India | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9868183172&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Cummins Inc. | **Customer Engineer** | Pune | 🏢 On-site | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6389299307&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | KONE | **GET - Sustainability** | Chennai | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1073390706&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Caterpillar Inc. | **NPI Team Leader** | Bengaluru | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5145102477&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
-<a name="readme-category-engineering-hardware"></a>
+<a name="readme-category-real-estate"></a>
 
-### Engineering - Hardware
+### Real Estate
 
 15 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Intuitive Surgical India | **Field Service Engineer 1** | Chandigarh | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1592399416&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **workplace ambassador** | Hyderabad | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2344595884&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Soft Services Executive** | Bengaluru | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3783626885&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Assistant Manager, Office Leasing Advisory** | Gurugram | 🏢 On-site | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4203569173&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Facility Executive- Soft Services** | Bengaluru | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3631450807&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Occupancy Planner** | Gurugram | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6683743995&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Associate, Lease Admin** | Gurugram | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6700981247&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Workspace Experience Enabler** | Hyderabad | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6747790102&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **Commercial Real Estate Portfolio Associate** | Hyderabad | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7149404455&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Workplace Experience Enabler** | Bengaluru | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9646437277&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ASSPL - Karnataka - B56 | **Executive- Licenses &amp; Permits, Real Estate** | Bengaluru | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4891000576&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Customer Relationship Executive (CRE)** | Bengaluru | 🏢 On-site | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5284810036&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Sustainability Analyst, Sustainable Operations** | Gurugram | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7649037669&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Cushman &amp; Wakefield | **Junior Site Executive** | Chennai | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3059338047&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Devdort | **Store Keeper** | Ahmedabad / Bengaluru +1 more | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8499455036&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Jones Lang LaSalle (JLL) | **Technical services Coordinator** | Bengaluru | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1149107119&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
+<a name="readme-category-engineering-hardware"></a>
+
+### Engineering - Hardware
+
+14 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Intel | **CPU Low Power Signoff Engineer** | Bengaluru | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1933649778&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Intuitive Surgical India | **Field Service Engineer 1** | Chandigarh | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1592399416&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Intuitive Surgical India | **Field Service Engineer** | Chennai | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1063233273&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Intuitive Surgical India | **Field Service Engineer** | Coimbatore | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4802606702&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Nvidia | **Formal Verification Engineer** | Gurugram | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4202162301&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | ihl | **Electronics &amp; Embedded Systems Engineer ( WFO ) \| Chennai** | Chennai | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6750529918&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Aptiv | **Electrical/Vibration Test Engineer** | Chennai | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4344978930&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Nvidia | **Power Architecture Engineer** | Bengaluru | — | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2192626910&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
@@ -2213,23 +2212,38 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Intel | **DFT Engineer / GPU Logic Design Engineer** | Bengaluru | 🔀 Hybrid | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3790533905&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Money Honey Financial Services Private Limited | **Hardware and Network Engineer** | Mumbai | 🏢 On-site | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4900604640&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Nvidia | **ASIC Design Engineer, Clocks** | Bengaluru | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6988017953&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Intel | **SoC Physical Design Engineer** | Bengaluru | 🔀 Hybrid | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4291859931&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-r-d-research-and-science"></a>
 
 ### R&amp;D / Research and Science
 
-7 listings · [Back to categories ↑](#browse-by-category)
+8 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Sika AG | **Lab Technician (3rd Party Payroll)** | Jhagadia | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3281787054&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Janes | **Geopolitical Intelligence Analyst - Sub-Saharan Africa** | Bengaluru | 🔀 Hybrid | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9038973723&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| CIMMYT | **RP26 Roster - Postdoctoral Fellow** | Delhi | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6440865311&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| CIMMYT | **RP26 Roster - Postdoctoral Fellow** | Delhi | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6440865311&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | MKS Instruments, Inc. | **Chemist, R&amp;D AEP** | Manesar | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4191948117&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | TAPI | **Analytical R&amp;D Analyst** | Noida | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6725652375&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Indian Institute of Management Bangalore | **Research Associate - Macroeconomics and Applied Econometrics** | Bengaluru | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2668490659&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Syngenta Group | **Packaging Associate** | Mormugao | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3740074577&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Enveda | **Scientist, Invivo Pharmacology** | Hyderabad | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9879114350&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
+<a name="readme-category-customer-service"></a>
+
+### Customer Service
+
+6 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| TransPerfect | **Service Desk Analyst \| Pune** | Pune | 🏢 On-site | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8754865910&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| WM Logistics India Private Ltd | **Customer Service - India Jr.Analyst, Process** | Gurugram | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1093829867&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Newfold Digital | **Abuse Mitigation &amp; Compliance Associate** | Mumbai | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7952996778&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TaskUs | **Teammate** | Gurugram | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9545780997&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Dow Chemical International Pvt Ltd | **Customer Service Specialist** | Navi Mumbai | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8087879766&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TaskUs | **teammate chariot wave 0** | Navi Mumbai | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6350886535&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-sales"></a>
 
@@ -2239,64 +2253,25 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| TD SYNNEX | **Inside Sales Specialist** | Chennai | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4597313124&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| TD SYNNEX | **Inside Sales Specialist** | Chennai | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4597313124&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Wesco | **Representative - Inside Sales** | Bengaluru | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7736060499&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | hsquare | **Partner Growth Executive** | Delhi | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1149127829&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Entrupy | **Sales Development Representative (SDR)** | Bengaluru | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6842024891&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | MongoDB | **Account Development Representative** | Gurugram | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9839513067&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Wesco | **Representative - Inside Sales** | Bengaluru | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1002921881&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
-<a name="readme-category-customer-service"></a>
-
-### Customer Service
-
-5 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| WM Logistics India Private Ltd | **Customer Service - India Jr.Analyst, Process** | Gurugram | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1093829867&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Newfold Digital | **Abuse Mitigation &amp; Compliance Associate** | Mumbai | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7952996778&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| TaskUs | **Teammate** | Gurugram | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9545780997&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Dow Chemical International Pvt Ltd | **Customer Service Specialist** | Navi Mumbai | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8087879766&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| TaskUs | **teammate chariot wave 0** | Navi Mumbai | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6350886535&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
 <a name="readme-category-quality-assurance"></a>
 
 ### Quality Assurance
 
-5 listings · [Back to categories ↑](#browse-by-category)
+4 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
 | Signzy | **QA-1** | Bengaluru | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6525876313&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | HighRadius | **Quality Analyst** | Hyderabad | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8833427042&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| finastra | **QA Automation Engineer** | Pune | 🔀 Hybrid | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8942789410&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | saladdays | **Quality Executive** | Bengaluru / Gurugram | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1983909706&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | TaskUs | **Quality Analyst** | Navi Mumbai | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1073257735&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
-<a name="readme-category-accounting"></a>
-
-### accounting
-
-3 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| RSM | **Tax Associate - Real Estate PortCo or Developers** | Hyderabad | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2433813154&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Conduent | **Accounting Services Associate II** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3175187668&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Control Risks | **Associate Consultant- Forensics** | Mumbai / Delhi | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5954671091&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
-<a name="readme-category-architecture-and-interior-design"></a>
-
-### Architecture and Interior Design
-
-3 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Mounee Consulting Services | **Interior Designer** | Jaipur | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4238810601&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Jones Lang LaSalle (JLL) | **Assistant Cost Management** | Hyderabad | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5430666960&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| Heads Up For Tails | **Interior Designer** | Gurugram | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9069651514&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-finance"></a>
 
@@ -2322,16 +2297,39 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Anglo-Eastern Ship Management | **Marine Personal Assistant - MTA** | Mumbai | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4696498966&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | gallagherandmohan | **Praxis Global Alliance - HR Associate - Build** | Mumbai | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3674651530&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
-<a name="readme-category-data-analyst"></a>
+<a name="readme-category-software-development"></a>
 
-### Data Analyst
+### Software Development
+
+3 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| DXC Technology | **RR-0332583 Analyst II Software Engineering** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2539245661&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| lnw | **Associate Front-end Software Engineer** | Pune | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4657814476&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| KLA | **Software Engineer (C++, Linux) / Associate, Software Development** | Chennai | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7731357927&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
+<a name="readme-category-accounting"></a>
+
+### accounting
 
 2 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| PwC | **IN\_Senior Associate\_SDET\_D&amp;A\_Advisory\_Bangalore** | Bengaluru | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1801696523&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| ClearView Healthcare Partners | **Data Analyst - Advanced Analytics** | Gurugram | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1116965558&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| RSM | **Tax Associate - Real Estate PortCo or Developers** | Hyderabad | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2433813154&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Conduent | **Accounting Services Associate II** | Bengaluru | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3175187668&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
+<a name="readme-category-architecture-and-interior-design"></a>
+
+### Architecture and Interior Design
+
+2 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Mounee Consulting Services | **Interior Designer** | Jaipur | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4238810601&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Heads Up For Tails | **Interior Designer** | Gurugram | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9069651514&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-engineering"></a>
 
@@ -2344,17 +2342,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Ivalua | **Associate Engineer (.NET, SQL, C#)** | Pune | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8368073191&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Cummins Inc. | **Product Design Technician - Level I** | Pune | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7743392123&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
-<a name="readme-category-food-service"></a>
-
-### Food Service
-
-2 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| saladdays | **Kitchen Associate** | Delhi | 🏢 On-site | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8312516276&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| saladdays | **Kitchen Associate** | Navi Mumbai | — | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8660563553&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
 <a name="readme-category-it-support"></a>
 
 ### IT Support
@@ -2363,7 +2350,7 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Diebold Nixdorf, Incorporated | **Service Desk Representative** | Hyderabad | — | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2300773100&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| belltechlogix | **Service Desk Associate 2** | Hyderabad | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8888772809&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | E2M Solutions | **Desktop Support Engineer** | Ahmedabad | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8341560772&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-risk-management"></a>
@@ -2377,16 +2364,27 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | SBI Card | **Executive - Falcon** | Gurugram | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4452356976&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Waystone | **Risk Analyst - Enterprise Resilience** | Mumbai | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6286808556&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
-<a name="readme-category-software-development"></a>
+<a name="readme-category-software-engineering"></a>
 
-### Software Development
+### Software Engineering
 
 2 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| lnw | **Associate Front-end Software Engineer** | Pune | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4657814476&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-| KLA | **Software Engineer (C++, Linux) / Associate, Software Development** | Chennai | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7731357927&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Nvidia | **System Software Engineer - GPU Profiling** | Pune | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1111534672&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Medpace, Inc. | **Software Engineer** | Navi Mumbai | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2350208572&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
+<a name="readme-category-travel"></a>
+
+### Travel
+
+2 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| tripjack | **Travel Consultant - Series** | Mumbai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7590107233&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| tripjack | **Travel Consultant - SOTO** | Mumbai | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2537682708&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-accountingfinance"></a>
 
@@ -2508,15 +2506,15 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | --- | --- | --- | --- | ---: | :---: |
 | Datamark, Inc. | **German Language Interpreter** | Chennai | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5035479831&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
-<a name="readme-category-data-management"></a>
+<a name="readme-category-data-analyst"></a>
 
-### data management
+### Data Analyst
 
 1 listing · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Citi | **Data Analyst- MIS and Tableau specialist** | Bengaluru | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6889704688&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| ClearView Healthcare Partners | **Data Analyst - Advanced Analytics** | Gurugram | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1116965558&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-data-science"></a>
 
@@ -2596,7 +2594,17 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Wells Fargo | **Trade Services Associate** | Hyderabad | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6511969484&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Wells Fargo | **Trade Services Associate** | Hyderabad | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6511969484&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
+<a name="readme-category-food-service"></a>
+
+### Food Service
+
+1 listing · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| saladdays | **Kitchen Associate** | Delhi | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8312516276&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-fraud-analysis"></a>
 
@@ -2657,6 +2665,16 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
 | DigiCert | **Application Security Engineer** | Bengaluru | — | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5150123041&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+
+<a name="readme-category-kyc"></a>
+
+### KYC
+
+1 listing · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| SBI Card | **Associate - VKYC, Support** | Chennai | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3998078837&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-logistics"></a>
 
@@ -2738,26 +2756,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | --- | --- | --- | --- | ---: | :---: |
 | HighRadius | **Deal Desk Analyst** | Hyderabad | — | 26 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4434449631&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
-<a name="readme-category-software-engineering"></a>
-
-### Software Engineering
-
-1 listing · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Medpace, Inc. | **Software Engineer** | Navi Mumbai | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2350208572&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
-<a name="readme-category-strategy"></a>
-
-### Strategy
-
-1 listing · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| PwC | **IN\_Associate\_Commercial Due Diligence \_Deals Strategy\_Advisory\_Mumbai** | Mumbai | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5719320668&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
 <a name="readme-category-supply-chain"></a>
 
 ### supply chain
@@ -2788,16 +2786,6 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | --- | --- | --- | --- | ---: | :---: |
 | RSM | **ITAX GES (Canada) - Associate 2** | Kolkata | — | 27 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1011663034&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
-<a name="readme-category-team-leader"></a>
-
-### Team Leader
-
-1 listing · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Datamark, Inc. | **Team Leader** | Chennai | — | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5871750328&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
-
 <a name="readme-category-translation"></a>
 
 ### Translation
@@ -2808,15 +2796,15 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 | --- | --- | --- | --- | ---: | :---: |
 | Datamark, Inc. | **Nepali Language Interpreter** | Chennai | — | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2467720234&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
-<a name="readme-category-travel"></a>
+<a name="readme-category-travel-coordinator"></a>
 
-### Travel
+### Travel Coordinator
 
 1 listing · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| tripjack | **Travel Consultant - SOTO** | Mumbai | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2537682708&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| Gartner, Inc. | **T&amp;E Specialist** | Gurugram | 🔀 Hybrid | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2441697066&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 <a name="readme-category-trust-and-safety"></a>
 
@@ -2832,14 +2820,16 @@ _Showing the newest 1,974 of 2,315 listings. GitHub limits the README size. [Bro
 
 ### Other
 
-4 listings · [Back to categories ↑](#browse-by-category)
+6 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Niyo | **Production Support Engineer** | Bengaluru | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7053247222&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
+| eClerx Services Ltd | **Associate Program Manager** | Pune | — | 🆕 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9825239505&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Driver Logistics LLP | **Logistics Executive** | Vijayawada | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1156549773&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Conduent | **Accounting Services Analyst II** | Bengaluru | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6997252471&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Sid&#39;s Farm | **Executive-Accounts Receivable** | Hyderabad | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3660255717&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 | Airwallex | **Sales Development Representative (AMER/EMEA/Hong Kong)** | Bengaluru | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2362060359&utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) |
 
 
-<!-- Pages build: ef56bd179a8f04ba814c2a1cb53a4f02a425ac1eec355060fe293fc0b54980fa -->
+<!-- Pages build: b6fb4d860722a7e89ddc7f771c1f0d8a19e9d9009202250032a9b0c7aa630eb5 -->
