@@ -6,7 +6,7 @@ Openings for recent graduates and people starting their careers.
 
 ![Openings](https://img.shields.io/badge/Openings-2%2C053-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-143-16a34a) ![Companies](https://img.shields.io/badge/Companies-688-7c3aed) ![Updated](https://img.shields.io/badge/Updated-every_3_hours-475569)
 
-**Feed last refreshed:** Entry-level: 2026-12-29 11:00 UTC
+**Feed last refreshed:** Entry-level: 2026-12-29 20:00 UTC
 
 [Browse the job board](https://verticeshq.github.io/india-entry-level-jobs/) · [Explore on Vertices](https://www.verticeshq.com/entry-level-jobs?utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=in_entry-level&utm_content=readme#connect)
 
